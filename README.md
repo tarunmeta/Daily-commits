@@ -2,13 +2,13 @@
 
 > Evidence-first dashboard powered by GitHub Trending, Hacker News, and CoinGecko snapshots.
 
-**Last Meaningful Data Update (UTC):** `2026-11-28 12:27:04 UTC`
+**Last Meaningful Data Update (UTC):** `2026-11-28 20:29:28 UTC`
 **Commit Policy:** `Commit only when tracked content changes`
 
 ## 📌 Today at a Glance
 
 - Top GitHub repo: **elementalsouls/Claude-BugHunter**
-- BTC: **$59,232.0** ↓ (-3.77%)
+- BTC: **$59,303.0** ↓ (-0.72%)
 - HN top story: **Google's DeepCrossAttention achieves comparable model quality up to 3x faster**
 
 ## 🔐 Data Freshness and Integrity
@@ -17,24 +17,24 @@
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 16 | 2026-11-22 00:07:29 UTC | `5aea500d3703` | +16 new repos, top changed: yes |
 | Hacker News | 5 | 2026-11-28 03:44:54 UTC | `681bbfe3e870` | +5 new stories, top changed: yes |
-| Crypto | 4 | 2026-11-28 12:27:04 UTC | `31a40ba8f9b5` | 4 assets moved, biggest mover: ethereum |
+| Crypto | 4 | 2026-11-28 20:29:28 UTC | `5438bfd20384` | 4 assets moved, biggest mover: solana |
 
 ## 🧭 Change Summary
 
 - GitHub: +16 new repos, top changed: yes
 - Hacker News: +5 new stories, top changed: yes
-- Crypto: 4 assets moved, biggest mover: ethereum
+- Crypto: 4 assets moved, biggest mover: solana
 
 ## 🩺 Engine Health
 
 | Metric | Value |
 | :--- | :--- |
-| Date (IST) | `2026-11-28` |
-| Commits Today | `3` / `100` |
-| Remaining Today | `97` |
-| Progress | `░░░░░░░░░░░░░░░░░░░░` 3% |
-| Streak | `111` day(s) |
-| Last Commit (IST) | `2026-11-28 09:14:54 IST` |
+| Date (IST) | `2026-11-29` |
+| Commits Today | `1` / `100` |
+| Remaining Today | `99` |
+| Progress | `░░░░░░░░░░░░░░░░░░░░` 1% |
+| Streak | `0` day(s) |
+| Last Commit (IST) | `2026-11-28 17:57:04 IST` |
 | Count Source | `git-history` |
 | Status | 🔄 `on-track` |
 
@@ -42,22 +42,22 @@
 
 | Date | Commits | Progress |
 | :--- | :--- | :--- |
-| 2026-11-22 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
 | 2026-11-23 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
 | 2026-11-24 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
 | 2026-11-25 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 | 2026-11-26 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
 | 2026-11-27 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
 | 2026-11-28 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
+| 2026-11-29 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
 
 ## 💰 Crypto Snapshot
 
 | Asset | Price (USD) | 24h Change | Trend |
 | :--- | ---: | ---: | :---: |
-| Bitcoin | $59,232.0 | -3.77% | 🔴 |
-| Ethereum | $1,649.51 | -4.09% | 🔴 |
-| Solana | $70.89 | -2.95% | 🔴 |
-| Bnb | $549.32 | -2.51% | 🔴 |
+| Bitcoin | $59,303.0 | -0.72% | 🔴 |
+| Ethereum | $1,646.05 | -1.13% | 🔴 |
+| Solana | $70.53 | -2.05% | 🔴 |
+| Bnb | $550.18 | -0.44% | 🔴 |
 
 ## 🚀 Top Trending Repositories
 

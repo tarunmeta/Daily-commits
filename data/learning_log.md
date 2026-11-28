@@ -4,6 +4,46 @@ This log tracks what I explored each day through the intelligence engine.
 
 ---
 
+## 📅 2026-11-29 (last updated: 01:59 IST)
+
+### 🧪 Source Integrity Snapshot
+| Source | Items | Last Fetch (IST) | Hash | Change Signal |
+| :--- | ---: | :--- | :--- | :--- |
+| GitHub Trending | 16 | 2026-11-22 05:37:29 IST | 5aea500d3703 | +16 new repos, top changed: yes |
+| Hacker News | 5 | 2026-11-28 09:14:54 IST | 681bbfe3e870 | +5 new stories, top changed: yes |
+| Crypto | 4 | 2026-11-29 01:59:28 IST | 5438bfd20384 | 4 assets moved, biggest mover: solana |
+
+### 🔎 What Changed Since Previous Snapshot
+- GitHub: +16 new repos, top changed: yes
+- Hacker News: +5 new stories, top changed: yes
+- Crypto: 4 assets moved, biggest mover: solana
+
+### 🚀 Trending Repos Tracked Today
+- **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** (Python) — A Claude Code skill bundle for bug hunting and external red-team work - 82 skill  
+  ⭐ 1,803 stars today
+- **[obra/superpowers](https://github.com/obra/superpowers)** (Shell) — An agentic skills framework & software development methodology that works.  
+  ⭐ 883 stars today
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** (Python) — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything  
+  ⭐ 769 stars today
+- **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** (Python) — 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.  
+  ⭐ 488 stars today
+- **[cursor/plugins](https://github.com/cursor/plugins)** (TypeScript) — Cursor plugin specification and official plugins  
+  ⭐ 260 stars today
+
+### 📰 Hacker News Stories
+- [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/) — Score: 183
+- [Atari Homebrew Awards Cancelled](https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/) — Score: 101
+- [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) — Score: 358
+- [The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh) — Score: 125
+- [Cyberpunk Television Shows](https://shellzine.net/cyberpunk-television/) — Score: 43
+
+### 💰 Crypto at Time of Update
+- Bitcoin: $59,303.0 🔴 -0.72%
+- Ethereum: $1,646.05 🔴 -1.13%
+- Solana: $70.53 🔴 -2.05%
+- Bnb: $550.18 🔴 -0.44%
+
+---
 
 
 ## 📅 2026-11-28 (last updated: 17:57 IST)
