@@ -2,26 +2,26 @@
 
 > Evidence-first dashboard powered by GitHub Trending, Hacker News, and CoinGecko snapshots.
 
-**Last Meaningful Data Update (UTC):** `2026-11-29 09:28:40 UTC`
+**Last Meaningful Data Update (UTC):** `2026-11-29 18:11:18 UTC`
 **Commit Policy:** `Commit only when tracked content changes`
 
 ## 📌 Today at a Glance
 
 - Top GitHub repo: **elementalsouls/Claude-BugHunter**
-- BTC: **$58,723.0** ↓ (-1.43%)
-- HN top story: **PocketBase has moved off GitHub**
+- BTC: **$59,995.0** ↑ (+1.07%)
+- HN top story: **TrojanMaxxing: One-shotting VLM backdoors with weight-space programming**
 
 ## 🔐 Data Freshness and Integrity
 
 | Source | Items | Last Fetch (UTC) | Hash | Change Summary |
 | :--- | ---: | :--- | :--- | :--- |
-| GitHub Trending | 16 | 2026-11-22 00:07:29 UTC | `5aea500d3703` | +16 new repos, top changed: yes |
-| Hacker News | 5 | 2026-11-29 01:33:24 UTC | `ccc41406776e` | +5 new stories, top changed: yes |
-| Crypto | 4 | 2026-11-29 09:28:40 UTC | `573ada01af16` | 4 assets moved, biggest mover: solana |
+| GitHub Trending | 16 | 2026-11-29 18:11:17 UTC | `b5065135f33e` | +0 new repos, top changed: no |
+| Hacker News | 5 | 2026-11-29 18:11:18 UTC | `1c343a69ccbe` | +5 new stories, top changed: yes |
+| Crypto | 4 | 2026-11-29 18:11:17 UTC | `177bc09c020a` | 4 assets moved, biggest mover: solana |
 
 ## 🧭 Change Summary
 
-- GitHub: +16 new repos, top changed: yes
+- GitHub: +0 new repos, top changed: no
 - Hacker News: +5 new stories, top changed: yes
 - Crypto: 4 assets moved, biggest mover: solana
 
@@ -30,11 +30,11 @@
 | Metric | Value |
 | :--- | :--- |
 | Date (IST) | `2026-11-29` |
-| Commits Today | `3` / `100` |
-| Remaining Today | `97` |
-| Progress | `░░░░░░░░░░░░░░░░░░░░` 3% |
+| Commits Today | `4` / `100` |
+| Remaining Today | `96` |
+| Progress | `░░░░░░░░░░░░░░░░░░░░` 4% |
 | Streak | `112` day(s) |
-| Last Commit (IST) | `2026-11-29 07:03:24 IST` |
+| Last Commit (IST) | `2026-11-29 14:58:40 IST` |
 | Count Source | `git-history` |
 | Status | 🔄 `on-track` |
 
@@ -48,39 +48,39 @@
 | 2026-11-26 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
 | 2026-11-27 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
 | 2026-11-28 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
-| 2026-11-29 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
+| 2026-11-29 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
 
 ## 💰 Crypto Snapshot
 
 | Asset | Price (USD) | 24h Change | Trend |
 | :--- | ---: | ---: | :---: |
-| Bitcoin | $58,723.0 | -1.43% | 🔴 |
-| Ethereum | $1,622.33 | -1.69% | 🔴 |
-| Solana | $69.78 | -1.70% | 🔴 |
-| Bnb | $545.52 | -0.86% | 🔴 |
+| Bitcoin | $59,995.0 | +1.07% | 🟢 |
+| Ethereum | $1,655.3 | +0.73% | 🟢 |
+| Solana | $71.82 | +2.22% | 🟢 |
+| Bnb | $553.8 | +0.50% | 🟢 |
 
 ## 🚀 Top Trending Repositories
 
 | Repository | Language | ⭐ Today | About |
 | :--- | :--- | ---: | :--- |
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 1,803 stars today | A Claude Code skill bundle for bug hunting and external red-team work - 82 skill… |
-| [obra/superpowers](https://github.com/obra/superpowers) | Shell | 883 stars today | An agentic skills framework & software development methodology that works. |
-| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | 769 stars today | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything… |
-| [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | 488 stars today | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
-| [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | 260 stars today | Cursor plugin specification and official plugins |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | 1,006 stars today | Knowledge infrastructure to make your agents smarter. Search, scrape and access … |
-| [nginx/nginx](https://github.com/nginx/nginx) | C | 189 stars today | The official NGINX Open Source repository. |
-| [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | C++ | 200 stars today | OpenVINO™ is an open source toolkit for optimizing and deploying AI inference |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 1,219 stars today | A Claude Code skill bundle for bug hunting and external red-team work - 85 skill… |
+| [obra/superpowers](https://github.com/obra/superpowers) | Shell | 825 stars today | An agentic skills framework & software development methodology that works. |
+| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | 617 stars today | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything… |
+| [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | 355 stars today | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
+| [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | 177 stars today | Cursor plugin specification and official plugins |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | 657 stars today | Knowledge infrastructure to make your agents smarter. Search, scrape and access … |
+| [nginx/nginx](https://github.com/nginx/nginx) | C | 96 stars today | The official NGINX Open Source repository. |
+| [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | C++ | 100 stars today | OpenVINO™ is an open source toolkit for optimizing and deploying AI inference |
 
 ## 📰 Top Hacker News Stories
 
 | Story | Score | 💬 |
 | :--- | ---: | ---: |
-| [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) | 160 | 62 |
-| [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) | 281 | 99 |
-| [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) | 1080 | 427 |
-| [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding) | 66 | 16 |
-| [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) | 914 | 349 |
+| [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425) | 79 | 21 |
+| [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) | 46 | 9 |
+| [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) | 478 | 230 |
+| [Microplastics in Household Dust](https://idw-online.de/en/news881452) | 11 | 1 |
+| [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn) | 133 | 47 |
 
 ---
 > This README is generated by automation scripts in `scripts/`.

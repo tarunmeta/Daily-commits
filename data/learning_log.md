@@ -6,44 +6,45 @@ This log tracks what I explored each day through the intelligence engine.
 
 
 
-## 📅 2026-11-29 (last updated: 14:58 IST)
+
+## 📅 2026-11-29 (last updated: 23:41 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
-| GitHub Trending | 16 | 2026-11-22 05:37:29 IST | 5aea500d3703 | +16 new repos, top changed: yes |
-| Hacker News | 5 | 2026-11-29 07:03:24 IST | ccc41406776e | +5 new stories, top changed: yes |
-| Crypto | 4 | 2026-11-29 14:58:40 IST | 573ada01af16 | 4 assets moved, biggest mover: solana |
+| GitHub Trending | 16 | 2026-11-29 23:41:17 IST | b5065135f33e | +0 new repos, top changed: no |
+| Hacker News | 5 | 2026-11-29 23:41:18 IST | 1c343a69ccbe | +5 new stories, top changed: yes |
+| Crypto | 4 | 2026-11-29 23:41:17 IST | 177bc09c020a | 4 assets moved, biggest mover: solana |
 
 ### 🔎 What Changed Since Previous Snapshot
-- GitHub: +16 new repos, top changed: yes
+- GitHub: +0 new repos, top changed: no
 - Hacker News: +5 new stories, top changed: yes
 - Crypto: 4 assets moved, biggest mover: solana
 
 ### 🚀 Trending Repos Tracked Today
-- **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** (Python) — A Claude Code skill bundle for bug hunting and external red-team work - 82 skill  
-  ⭐ 1,803 stars today
+- **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** (Python) — A Claude Code skill bundle for bug hunting and external red-team work - 85 skill  
+  ⭐ 1,219 stars today
 - **[obra/superpowers](https://github.com/obra/superpowers)** (Shell) — An agentic skills framework & software development methodology that works.  
-  ⭐ 883 stars today
+  ⭐ 825 stars today
 - **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** (Python) — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything  
-  ⭐ 769 stars today
+  ⭐ 617 stars today
 - **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** (Python) — 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.  
-  ⭐ 488 stars today
+  ⭐ 355 stars today
 - **[cursor/plugins](https://github.com/cursor/plugins)** (TypeScript) — Cursor plugin specification and official plugins  
-  ⭐ 260 stars today
+  ⭐ 177 stars today
 
 ### 📰 Hacker News Stories
-- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) — Score: 160
-- [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) — Score: 281
-- [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) — Score: 1080
-- [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding) — Score: 66
-- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) — Score: 914
+- [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425) — Score: 79
+- [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) — Score: 46
+- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) — Score: 478
+- [Microplastics in Household Dust](https://idw-online.de/en/news881452) — Score: 11
+- [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn) — Score: 133
 
 ### 💰 Crypto at Time of Update
-- Bitcoin: $58,723.0 🔴 -1.43%
-- Ethereum: $1,622.33 🔴 -1.69%
-- Solana: $69.78 🔴 -1.70%
-- Bnb: $545.52 🔴 -0.86%
+- Bitcoin: $59,995.0 🟢 +1.07%
+- Ethereum: $1,655.3 🟢 +0.73%
+- Solana: $71.82 🟢 +2.22%
+- Bnb: $553.8 🟢 +0.50%
 
 ---
 ## 📅 2026-11-28 (last updated: 17:57 IST)
