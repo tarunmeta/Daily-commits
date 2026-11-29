@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-11-28 03:44:54 UTC",
-    "fetched_at_ist": "2026-11-28 09:14:54 IST",
+    "fetched_at_utc": "2026-11-29 01:33:24 UTC",
+    "fetched_at_ist": "2026-11-29 07:03:24 IST",
     "item_count": 5,
-    "content_hash": "681bbfe3e8704e27d9243936d86c02fa0508b4950b75efb8e480ed61fd109fd8",
-    "previous_hash": "95d5fe0e64eb3bf75fdbfe4ce0db50ed98c727619edadb38b21ff0b2f4be6437",
+    "content_hash": "ccc41406776e89e39534fb5e20c5c7621c8dc61609a1a6515d8dc85ddf605372",
+    "previous_hash": "681bbfe3e8704e27d9243936d86c02fa0508b4950b75efb8e480ed61fd109fd8",
     "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50672565,
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "score": 183,
-      "comments": 61
+      "id": 50682659,
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "score": 160,
+      "comments": 62
     },
     {
-      "id": 50673688,
-      "title": "Atari Homebrew Awards Cancelled",
-      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-      "score": 101,
-      "comments": 77
+      "id": 50681616,
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "score": 281,
+      "comments": 99
     },
     {
-      "id": 50643158,
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "score": 358,
-      "comments": 227
+      "id": 50676723,
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "score": 1080,
+      "comments": 427
     },
     {
-      "id": 50657346,
-      "title": "The Balatro Timeline",
-      "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-      "score": 125,
-      "comments": 24
+      "id": 50682381,
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "score": 66,
+      "comments": 16
     },
     {
-      "id": 50644213,
-      "title": "Cyberpunk Television Shows",
-      "url": "https://shellzine.net/cyberpunk-television/",
-      "score": 43,
-      "comments": 39
+      "id": 50676390,
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "score": 914,
+      "comments": 349
     }
   ]
 }

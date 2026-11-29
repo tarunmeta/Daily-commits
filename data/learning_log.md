@@ -4,13 +4,14 @@ This log tracks what I explored each day through the intelligence engine.
 
 ---
 
-## 📅 2026-11-29 (last updated: 01:59 IST)
+
+## 📅 2026-11-29 (last updated: 07:03 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 16 | 2026-11-22 05:37:29 IST | 5aea500d3703 | +16 new repos, top changed: yes |
-| Hacker News | 5 | 2026-11-28 09:14:54 IST | 681bbfe3e870 | +5 new stories, top changed: yes |
+| Hacker News | 5 | 2026-11-29 07:03:24 IST | ccc41406776e | +5 new stories, top changed: yes |
 | Crypto | 4 | 2026-11-29 01:59:28 IST | 5438bfd20384 | 4 assets moved, biggest mover: solana |
 
 ### 🔎 What Changed Since Previous Snapshot
@@ -31,11 +32,11 @@ This log tracks what I explored each day through the intelligence engine.
   ⭐ 260 stars today
 
 ### 📰 Hacker News Stories
-- [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/) — Score: 183
-- [Atari Homebrew Awards Cancelled](https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/) — Score: 101
-- [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) — Score: 358
-- [The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh) — Score: 125
-- [Cyberpunk Television Shows](https://shellzine.net/cyberpunk-television/) — Score: 43
+- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) — Score: 160
+- [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) — Score: 281
+- [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) — Score: 1080
+- [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding) — Score: 66
+- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) — Score: 914
 
 ### 💰 Crypto at Time of Update
 - Bitcoin: $59,303.0 🔴 -0.72%
@@ -44,8 +45,6 @@ This log tracks what I explored each day through the intelligence engine.
 - Bnb: $550.18 🔴 -0.44%
 
 ---
-
-
 ## 📅 2026-11-28 (last updated: 17:57 IST)
 
 ### 🧪 Source Integrity Snapshot
