@@ -5,14 +5,15 @@ This log tracks what I explored each day through the intelligence engine.
 ---
 
 
-## 📅 2026-11-29 (last updated: 07:03 IST)
+
+## 📅 2026-11-29 (last updated: 14:58 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 16 | 2026-11-22 05:37:29 IST | 5aea500d3703 | +16 new repos, top changed: yes |
 | Hacker News | 5 | 2026-11-29 07:03:24 IST | ccc41406776e | +5 new stories, top changed: yes |
-| Crypto | 4 | 2026-11-29 01:59:28 IST | 5438bfd20384 | 4 assets moved, biggest mover: solana |
+| Crypto | 4 | 2026-11-29 14:58:40 IST | 573ada01af16 | 4 assets moved, biggest mover: solana |
 
 ### 🔎 What Changed Since Previous Snapshot
 - GitHub: +16 new repos, top changed: yes
@@ -39,10 +40,10 @@ This log tracks what I explored each day through the intelligence engine.
 - [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) — Score: 914
 
 ### 💰 Crypto at Time of Update
-- Bitcoin: $59,303.0 🔴 -0.72%
-- Ethereum: $1,646.05 🔴 -1.13%
-- Solana: $70.53 🔴 -2.05%
-- Bnb: $550.18 🔴 -0.44%
+- Bitcoin: $58,723.0 🔴 -1.43%
+- Ethereum: $1,622.33 🔴 -1.69%
+- Solana: $69.78 🔴 -1.70%
+- Bnb: $545.52 🔴 -0.86%
 
 ---
 ## 📅 2026-11-28 (last updated: 17:57 IST)
