@@ -4,6 +4,46 @@ This log tracks what I explored each day through the intelligence engine.
 
 ---
 
+## 📅 2026-12-01 (last updated: 05:50 IST)
+
+### 🧪 Source Integrity Snapshot
+| Source | Items | Last Fetch (IST) | Hash | Change Signal |
+| :--- | ---: | :--- | :--- | :--- |
+| GitHub Trending | 16 | 2026-11-29 23:41:17 IST | b5065135f33e | +0 new repos, top changed: no |
+| Hacker News | 5 | 2026-11-29 23:41:18 IST | 1c343a69ccbe | +5 new stories, top changed: yes |
+| Crypto | 4 | 2026-11-30 05:50:03 IST | f72c8d9e12d0 | 4 assets moved, biggest mover: solana |
+
+### 🔎 What Changed Since Previous Snapshot
+- GitHub: +0 new repos, top changed: no
+- Hacker News: +5 new stories, top changed: yes
+- Crypto: 4 assets moved, biggest mover: solana
+
+### 🚀 Trending Repos Tracked Today
+- **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** (Python) — A Claude Code skill bundle for bug hunting and external red-team work - 85 skill  
+  ⭐ 1,219 stars today
+- **[obra/superpowers](https://github.com/obra/superpowers)** (Shell) — An agentic skills framework & software development methodology that works.  
+  ⭐ 825 stars today
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** (Python) — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything  
+  ⭐ 617 stars today
+- **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** (Python) — 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.  
+  ⭐ 355 stars today
+- **[cursor/plugins](https://github.com/cursor/plugins)** (TypeScript) — Cursor plugin specification and official plugins  
+  ⭐ 177 stars today
+
+### 📰 Hacker News Stories
+- [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425) — Score: 79
+- [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) — Score: 46
+- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) — Score: 478
+- [Microplastics in Household Dust](https://idw-online.de/en/news881452) — Score: 11
+- [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn) — Score: 133
+
+### 💰 Crypto at Time of Update
+- Bitcoin: $59,968.0 🟢 +1.24%
+- Ethereum: $1,656.48 🟢 +0.76%
+- Solana: $71.38 🟢 +1.52%
+- Bnb: $555.55 🟢 +0.83%
+
+---
 
 ## 📅 2026-11-30 (last updated: 05:50 IST)
 
