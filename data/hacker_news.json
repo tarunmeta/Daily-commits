@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-11-29 18:11:18 UTC",
-    "fetched_at_ist": "2026-11-29 23:41:18 IST",
+    "fetched_at_utc": "2026-12-02 08:32:25 UTC",
+    "fetched_at_ist": "2026-12-02 14:02:25 IST",
     "item_count": 5,
-    "content_hash": "1c343a69ccbebf3afe583365079841958abdd3e96cdbaad1ef14fb1f06cac468",
-    "previous_hash": "ccc41406776e89e39534fb5e20c5c7621c8dc61609a1a6515d8dc85ddf605372",
+    "content_hash": "98897d0e9edc3df2030e02b75a109c5e2c433b31b65d9a78d6dd2e3c490cb2d8",
+    "previous_hash": "1c343a69ccbebf3afe583365079841958abdd3e96cdbaad1ef14fb1f06cac468",
     "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50689903,
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "score": 79,
-      "comments": 21
+      "id": 50718402,
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "score": 1417,
+      "comments": 574
     },
     {
-      "id": 50689816,
-      "title": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "score": 46,
-      "comments": 9
+      "id": 50724771,
+      "title": "TinyGo 0.45.0 Released",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "score": 131,
+      "comments": 14
     },
     {
-      "id": 50686688,
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "score": 478,
-      "comments": 230
+      "id": 50724017,
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "score": 171,
+      "comments": 103
     },
     {
-      "id": 50690267,
-      "title": "Microplastics in Household Dust",
-      "url": "https://idw-online.de/en/news881452",
-      "score": 11,
-      "comments": 1
+      "id": 50724381,
+      "title": "OpenMono: The open-source mono font",
+      "url": "https://openmono.com/",
+      "score": 142,
+      "comments": 45
     },
     {
-      "id": 50687448,
-      "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "url": "https://github.com/abedegno/borland-reborn",
-      "score": 133,
-      "comments": 47
+      "id": 50698717,
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "score": 513,
+      "comments": 569
     }
   ]
 }
