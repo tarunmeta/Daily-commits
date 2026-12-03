@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-02 08:32:25 UTC",
-    "fetched_at_ist": "2026-12-02 14:02:25 IST",
+    "fetched_at_utc": "2026-12-03 10:40:46 UTC",
+    "fetched_at_ist": "2026-12-03 16:10:46 IST",
     "item_count": 5,
-    "content_hash": "98897d0e9edc3df2030e02b75a109c5e2c433b31b65d9a78d6dd2e3c490cb2d8",
-    "previous_hash": "1c343a69ccbebf3afe583365079841958abdd3e96cdbaad1ef14fb1f06cac468",
+    "content_hash": "139e1c3f58dc6528c45712bb8c2a3b5ae08e06489829c0649fc683f8895f72b8",
+    "previous_hash": "98897d0e9edc3df2030e02b75a109c5e2c433b31b65d9a78d6dd2e3c490cb2d8",
     "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50718402,
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "score": 1417,
-      "comments": 574
+      "id": 50742477,
+      "title": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org",
+      "score": 119,
+      "comments": 58
     },
     {
-      "id": 50724771,
-      "title": "TinyGo 0.45.0 Released",
-      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-      "score": 131,
-      "comments": 14
+      "id": 50730738,
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "score": 2305,
+      "comments": 1122
     },
     {
-      "id": 50724017,
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "score": 171,
-      "comments": 103
+      "id": 50736464,
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "score": 816,
+      "comments": 179
     },
     {
-      "id": 50724381,
-      "title": "OpenMono: The open-source mono font",
-      "url": "https://openmono.com/",
-      "score": 142,
-      "comments": 45
+      "id": 50734452,
+      "title": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "score": 922,
+      "comments": 264
     },
     {
-      "id": 50698717,
-      "title": "Advent of Code 2026",
-      "url": "https://adventofcode.com/",
-      "score": 513,
-      "comments": 569
+      "id": 50742379,
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "score": 31,
+      "comments": 5
     }
   ]
 }
