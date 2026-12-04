@@ -2,13 +2,13 @@
 
 > Evidence-first dashboard powered by GitHub Trending, Hacker News, and CoinGecko snapshots.
 
-**Last Meaningful Data Update (UTC):** `2026-12-03 10:40:46 UTC`
+**Last Meaningful Data Update (UTC):** `2026-12-04 23:15:43 UTC`
 **Commit Policy:** `Commit only when tracked content changes`
 
 ## 📌 Today at a Glance
 
 - Top GitHub repo: **elementalsouls/Claude-BugHunter**
-- BTC: **$59,968.0** ↑ (+1.24%)
+- BTC: **$44,279.0** ↓ (-17.27%)
 - HN top story: **Anatomy of an AI Kill Chain**
 
 ## 🔐 Data Freshness and Integrity
@@ -17,7 +17,7 @@
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 16 | 2026-11-29 18:11:17 UTC | `b5065135f33e` | +0 new repos, top changed: no |
 | Hacker News | 5 | 2026-12-03 10:40:46 UTC | `139e1c3f58dc` | +5 new stories, top changed: yes |
-| Crypto | 4 | 2026-11-30 00:20:03 UTC | `f72c8d9e12d0` | 4 assets moved, biggest mover: solana |
+| Crypto | 4 | 2026-12-04 23:15:43 UTC | `801337bfe224` | 4 assets moved, biggest mover: solana |
 
 ## 🧭 Change Summary
 
@@ -29,12 +29,12 @@
 
 | Metric | Value |
 | :--- | :--- |
-| Date (IST) | `2026-12-04` |
-| Commits Today | `2` / `100` |
-| Remaining Today | `98` |
-| Progress | `░░░░░░░░░░░░░░░░░░░░` 2% |
-| Streak | `116` day(s) |
-| Last Commit (IST) | `2026-12-04 12:44:47 IST` |
+| Date (IST) | `2026-12-05` |
+| Commits Today | `1` / `100` |
+| Remaining Today | `99` |
+| Progress | `░░░░░░░░░░░░░░░░░░░░` 1% |
+| Streak | `0` day(s) |
+| Last Commit (IST) | `2026-12-04 21:33:08 IST` |
 | Count Source | `git-history` |
 | Status | 🔄 `on-track` |
 
@@ -42,22 +42,22 @@
 
 | Date | Commits | Progress |
 | :--- | :--- | :--- |
-| 2026-11-28 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
 | 2026-11-29 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
 | 2026-11-30 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 | 2026-12-01 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 | 2026-12-02 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
 | 2026-12-03 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
 | 2026-12-04 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
+| 2026-12-05 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
 
 ## 💰 Crypto Snapshot
 
 | Asset | Price (USD) | 24h Change | Trend |
 | :--- | ---: | ---: | :---: |
-| Bitcoin | $59,968.0 | +1.24% | 🟢 |
-| Ethereum | $1,656.48 | +0.76% | 🟢 |
-| Solana | $71.38 | +1.52% | 🟢 |
-| Bnb | $555.55 | +0.83% | 🟢 |
+| Bitcoin | $44,279.0 | -17.27% | 🔴 |
+| Ethereum | $1,395.58 | -14.18% | 🔴 |
+| Solana | $55.81 | -19.57% | 🔴 |
+| Bnb | $422.64 | -19.08% | 🔴 |
 
 ## 🚀 Top Trending Repositories
 
