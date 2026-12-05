@@ -4,13 +4,14 @@ This log tracks what I explored each day through the intelligence engine.
 
 ---
 
-## 📅 2026-12-05 (last updated: 04:45 IST)
+
+## 📅 2026-12-05 (last updated: 10:07 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 16 | 2026-11-29 23:41:17 IST | b5065135f33e | +0 new repos, top changed: no |
-| Hacker News | 5 | 2026-12-03 16:10:46 IST | 139e1c3f58dc | +5 new stories, top changed: yes |
+| Hacker News | 5 | 2026-12-05 10:07:51 IST | cf55adbc0b04 | +5 new stories, top changed: yes |
 | Crypto | 4 | 2026-12-05 04:45:43 IST | 801337bfe224 | 4 assets moved, biggest mover: solana |
 
 ### 🔎 What Changed Since Previous Snapshot
@@ -31,11 +32,11 @@ This log tracks what I explored each day through the intelligence engine.
   ⭐ 177 stars today
 
 ### 📰 Hacker News Stories
-- [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org) — Score: 119
-- [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) — Score: 2305
-- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) — Score: 816
-- [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/) — Score: 922
-- [Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios](https://github.com/welcome-to-the-sunny-side/misa77/tree/main) — Score: 31
+- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) — Score: 334
+- [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) — Score: 120
+- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) — Score: 818
+- [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys) — Score: 176
+- [Tinybrowser: A browser running directly in the browser](https://tinybrowser.ericc.ch/) — Score: 56
 
 ### 💰 Crypto at Time of Update
 - Bitcoin: $44,279.0 🔴 -17.27%
@@ -44,7 +45,6 @@ This log tracks what I explored each day through the intelligence engine.
 - Bnb: $422.64 🔴 -19.08%
 
 ---
-
 ## 📅 2026-12-04 (last updated: 16:10 IST)
 
 ### 🧪 Source Integrity Snapshot

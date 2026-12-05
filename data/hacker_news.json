@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-03 10:40:46 UTC",
-    "fetched_at_ist": "2026-12-03 16:10:46 IST",
+    "fetched_at_utc": "2026-12-05 04:37:51 UTC",
+    "fetched_at_ist": "2026-12-05 10:07:51 IST",
     "item_count": 5,
-    "content_hash": "139e1c3f58dc6528c45712bb8c2a3b5ae08e06489829c0649fc683f8895f72b8",
-    "previous_hash": "98897d0e9edc3df2030e02b75a109c5e2c433b31b65d9a78d6dd2e3c490cb2d8",
+    "content_hash": "cf55adbc0b048fb051676f3facf1ba75f182596d0fec4aa3eaf2ed47d95c7089",
+    "previous_hash": "139e1c3f58dc6528c45712bb8c2a3b5ae08e06489829c0649fc683f8895f72b8",
     "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50742477,
-      "title": "Anatomy of an AI Kill Chain",
-      "url": "https://ai-killchain.airwars.org",
-      "score": 119,
-      "comments": 58
+      "id": 50768834,
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "score": 334,
+      "comments": 138
     },
     {
-      "id": 50730738,
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "score": 2305,
-      "comments": 1122
+      "id": 50769342,
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "score": 120,
+      "comments": 71
     },
     {
-      "id": 50736464,
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "score": 816,
-      "comments": 179
+      "id": 50762585,
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "score": 818,
+      "comments": 577
     },
     {
-      "id": 50734452,
-      "title": "What to Make of the NSA Advisory",
-      "url": "https://words.filippo.io/nsa-advisory/",
-      "score": 922,
-      "comments": 264
+      "id": 50767789,
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "score": 176,
+      "comments": 65
     },
     {
-      "id": 50742379,
-      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-      "score": 31,
-      "comments": 5
+      "id": 50769304,
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "url": "https://tinybrowser.ericc.ch/",
+      "score": 56,
+      "comments": 32
     }
   ]
 }
