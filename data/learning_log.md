@@ -4,6 +4,46 @@ This log tracks what I explored each day through the intelligence engine.
 
 ---
 
+## 📅 2026-12-07 (last updated: 00:58 IST)
+
+### 🧪 Source Integrity Snapshot
+| Source | Items | Last Fetch (IST) | Hash | Change Signal |
+| :--- | ---: | :--- | :--- | :--- |
+| GitHub Trending | 16 | 2026-11-29 23:41:17 IST | b5065135f33e | +0 new repos, top changed: no |
+| Hacker News | 5 | 2026-12-05 10:07:51 IST | cf55adbc0b04 | +5 new stories, top changed: yes |
+| Crypto | 4 | 2026-12-07 00:58:45 IST | 5c4417b32239 | 4 assets moved, biggest mover: solana |
+
+### 🔎 What Changed Since Previous Snapshot
+- GitHub: +0 new repos, top changed: no
+- Hacker News: +5 new stories, top changed: yes
+- Crypto: 4 assets moved, biggest mover: solana
+
+### 🚀 Trending Repos Tracked Today
+- **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** (Python) — A Claude Code skill bundle for bug hunting and external red-team work - 85 skill  
+  ⭐ 1,219 stars today
+- **[obra/superpowers](https://github.com/obra/superpowers)** (Shell) — An agentic skills framework & software development methodology that works.  
+  ⭐ 825 stars today
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** (Python) — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything  
+  ⭐ 617 stars today
+- **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** (Python) — 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.  
+  ⭐ 355 stars today
+- **[cursor/plugins](https://github.com/cursor/plugins)** (TypeScript) — Cursor plugin specification and official plugins  
+  ⭐ 177 stars today
+
+### 📰 Hacker News Stories
+- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) — Score: 334
+- [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) — Score: 120
+- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) — Score: 818
+- [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys) — Score: 176
+- [Tinybrowser: A browser running directly in the browser](https://tinybrowser.ericc.ch/) — Score: 56
+
+### 💰 Crypto at Time of Update
+- Bitcoin: $45,974.0 🟢 +6.41%
+- Ethereum: $1,436.81 🟢 +9.27%
+- Solana: $61.51 🟢 +10.50%
+- Bnb: $456.92 🟢 +8.22%
+
+---
 
 
 ## 📅 2026-12-06 (last updated: 16:59 IST)
