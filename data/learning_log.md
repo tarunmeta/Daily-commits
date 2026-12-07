@@ -4,19 +4,20 @@ This log tracks what I explored each day through the intelligence engine.
 
 ---
 
-## 📅 2026-12-07 (last updated: 00:58 IST)
+
+## 📅 2026-12-07 (last updated: 06:56 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 16 | 2026-11-29 23:41:17 IST | b5065135f33e | +0 new repos, top changed: no |
 | Hacker News | 5 | 2026-12-05 10:07:51 IST | cf55adbc0b04 | +5 new stories, top changed: yes |
-| Crypto | 4 | 2026-12-07 00:58:45 IST | 5c4417b32239 | 4 assets moved, biggest mover: solana |
+| Crypto | 4 | 2026-12-07 06:56:38 IST | 44aabde5dc4b | 4 assets moved, biggest mover: bnb |
 
 ### 🔎 What Changed Since Previous Snapshot
 - GitHub: +0 new repos, top changed: no
 - Hacker News: +5 new stories, top changed: yes
-- Crypto: 4 assets moved, biggest mover: solana
+- Crypto: 4 assets moved, biggest mover: bnb
 
 ### 🚀 Trending Repos Tracked Today
 - **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** (Python) — A Claude Code skill bundle for bug hunting and external red-team work - 85 skill  
@@ -38,14 +39,12 @@ This log tracks what I explored each day through the intelligence engine.
 - [Tinybrowser: A browser running directly in the browser](https://tinybrowser.ericc.ch/) — Score: 56
 
 ### 💰 Crypto at Time of Update
-- Bitcoin: $45,974.0 🟢 +6.41%
-- Ethereum: $1,436.81 🟢 +9.27%
-- Solana: $61.51 🟢 +10.50%
-- Bnb: $456.92 🟢 +8.22%
+- Bitcoin: $46,007.0 🟢 +5.76%
+- Ethereum: $1,426.41 🟢 +5.80%
+- Solana: $60.52 🟢 +4.27%
+- Bnb: $456.16 🟢 +5.82%
 
 ---
-
-
 ## 📅 2026-12-06 (last updated: 16:59 IST)
 
 ### 🧪 Source Integrity Snapshot

@@ -2,13 +2,13 @@
 
 > Evidence-first dashboard powered by GitHub Trending, Hacker News, and CoinGecko snapshots.
 
-**Last Meaningful Data Update (UTC):** `2026-12-06 19:28:45 UTC`
+**Last Meaningful Data Update (UTC):** `2026-12-07 01:26:38 UTC`
 **Commit Policy:** `Commit only when tracked content changes`
 
 ## 📌 Today at a Glance
 
 - Top GitHub repo: **elementalsouls/Claude-BugHunter**
-- BTC: **$45,974.0** ↑ (+6.41%)
+- BTC: **$46,007.0** ↑ (+5.76%)
 - HN top story: **My OpenAI Dot made a discovery without me asking**
 
 ## 🔐 Data Freshness and Integrity
@@ -17,24 +17,24 @@
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 16 | 2026-11-29 18:11:17 UTC | `b5065135f33e` | +0 new repos, top changed: no |
 | Hacker News | 5 | 2026-12-05 04:37:51 UTC | `cf55adbc0b04` | +5 new stories, top changed: yes |
-| Crypto | 4 | 2026-12-06 19:28:45 UTC | `5c4417b32239` | 4 assets moved, biggest mover: solana |
+| Crypto | 4 | 2026-12-07 01:26:38 UTC | `44aabde5dc4b` | 4 assets moved, biggest mover: bnb |
 
 ## 🧭 Change Summary
 
 - GitHub: +0 new repos, top changed: no
 - Hacker News: +5 new stories, top changed: yes
-- Crypto: 4 assets moved, biggest mover: solana
+- Crypto: 4 assets moved, biggest mover: bnb
 
 ## 🩺 Engine Health
 
 | Metric | Value |
 | :--- | :--- |
 | Date (IST) | `2026-12-07` |
-| Commits Today | `1` / `100` |
-| Remaining Today | `99` |
-| Progress | `░░░░░░░░░░░░░░░░░░░░` 1% |
-| Streak | `0` day(s) |
-| Last Commit (IST) | `2026-12-06 16:59:29 IST` |
+| Commits Today | `2` / `100` |
+| Remaining Today | `98` |
+| Progress | `░░░░░░░░░░░░░░░░░░░░` 2% |
+| Streak | `119` day(s) |
+| Last Commit (IST) | `2026-12-07 00:58:46 IST` |
 | Count Source | `git-history` |
 | Status | 🔄 `on-track` |
 
@@ -48,16 +48,16 @@
 | 2026-12-04 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 | 2026-12-05 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
 | 2026-12-06 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
-| 2026-12-07 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
+| 2026-12-07 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 
 ## 💰 Crypto Snapshot
 
 | Asset | Price (USD) | 24h Change | Trend |
 | :--- | ---: | ---: | :---: |
-| Bitcoin | $45,974.0 | +6.41% | 🟢 |
-| Ethereum | $1,436.81 | +9.27% | 🟢 |
-| Solana | $61.51 | +10.50% | 🟢 |
-| Bnb | $456.92 | +8.22% | 🟢 |
+| Bitcoin | $46,007.0 | +5.76% | 🟢 |
+| Ethereum | $1,426.41 | +5.80% | 🟢 |
+| Solana | $60.52 | +4.27% | 🟢 |
+| Bnb | $456.16 | +5.82% | 🟢 |
 
 ## 🚀 Top Trending Repositories
 
