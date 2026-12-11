@@ -4,6 +4,46 @@ This log tracks what I explored each day through the intelligence engine.
 
 ---
 
+## 📅 2026-12-11 (last updated: 09:13 IST)
+
+### 🧪 Source Integrity Snapshot
+| Source | Items | Last Fetch (IST) | Hash | Change Signal |
+| :--- | ---: | :--- | :--- | :--- |
+| GitHub Trending | 16 | 2026-11-29 23:41:17 IST | b5065135f33e | +0 new repos, top changed: no |
+| Hacker News | 5 | 2026-12-11 09:13:46 IST | 027bc3d949c9 | +5 new stories, top changed: yes |
+| Crypto | 4 | 2026-12-10 15:54:08 IST | d80f1ea5cb60 | 4 assets moved, biggest mover: bitcoin |
+
+### 🔎 What Changed Since Previous Snapshot
+- GitHub: +0 new repos, top changed: no
+- Hacker News: +5 new stories, top changed: yes
+- Crypto: 4 assets moved, biggest mover: bitcoin
+
+### 🚀 Trending Repos Tracked Today
+- **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** (Python) — A Claude Code skill bundle for bug hunting and external red-team work - 85 skill  
+  ⭐ 1,219 stars today
+- **[obra/superpowers](https://github.com/obra/superpowers)** (Shell) — An agentic skills framework & software development methodology that works.  
+  ⭐ 825 stars today
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** (Python) — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything  
+  ⭐ 617 stars today
+- **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** (Python) — 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.  
+  ⭐ 355 stars today
+- **[cursor/plugins](https://github.com/cursor/plugins)** (TypeScript) — Cursor plugin specification and official plugins  
+  ⭐ 177 stars today
+
+### 📰 Hacker News Stories
+- [Pretraining Data Can Play a Large Role in Misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/) — Score: 53
+- [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) — Score: 466
+- [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/) — Score: 234
+- [Evangelion UI](https://www.ff.bio/ui/evangelion) — Score: 380
+- [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html) — Score: 402
+
+### 💰 Crypto at Time of Update
+- Bitcoin: $47,826.0 🔴 -2.31%
+- Ethereum: $1,462.93 🟢 +0.60%
+- Solana: $59.66 🔴 -1.99%
+- Bnb: $444.81 🔴 -1.63%
+
+---
 
 ## 📅 2026-12-10 (last updated: 15:54 IST)
 
