@@ -4,13 +4,14 @@ This log tracks what I explored each day through the intelligence engine.
 
 ---
 
-## 📅 2026-12-12 (last updated: 09:13 IST)
+
+## 📅 2026-12-12 (last updated: 16:01 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 16 | 2026-11-29 23:41:17 IST | b5065135f33e | +0 new repos, top changed: no |
-| Hacker News | 5 | 2026-12-11 09:13:46 IST | 027bc3d949c9 | +5 new stories, top changed: yes |
+| Hacker News | 5 | 2026-12-12 16:01:57 IST | ad07b8e5f998 | +5 new stories, top changed: yes |
 | Crypto | 4 | 2026-12-10 15:54:08 IST | d80f1ea5cb60 | 4 assets moved, biggest mover: bitcoin |
 
 ### 🔎 What Changed Since Previous Snapshot
@@ -31,11 +32,11 @@ This log tracks what I explored each day through the intelligence engine.
   ⭐ 177 stars today
 
 ### 📰 Hacker News Stories
-- [Pretraining Data Can Play a Large Role in Misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/) — Score: 53
-- [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) — Score: 466
-- [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/) — Score: 234
-- [Evangelion UI](https://www.ff.bio/ui/evangelion) — Score: 380
-- [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html) — Score: 402
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) — Score: 1455
+- [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) — Score: 108
+- [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/) — Score: 126
+- [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) — Score: 297
+- [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/) — Score: 258
 
 ### 💰 Crypto at Time of Update
 - Bitcoin: $47,826.0 🔴 -2.31%

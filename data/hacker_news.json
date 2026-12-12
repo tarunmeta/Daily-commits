@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-11 03:43:46 UTC",
-    "fetched_at_ist": "2026-12-11 09:13:46 IST",
+    "fetched_at_utc": "2026-12-12 10:31:57 UTC",
+    "fetched_at_ist": "2026-12-12 16:01:57 IST",
     "item_count": 5,
-    "content_hash": "027bc3d949c9fee9f674c3f7b79561669f097cdc9d1e5714608d9a192e17265d",
-    "previous_hash": "cf55adbc0b048fb051676f3facf1ba75f182596d0fec4aa3eaf2ed47d95c7089",
+    "content_hash": "ad07b8e5f9982ef534694c9d5017739509efb57c38076a813745a426bb281cf6",
+    "previous_hash": "027bc3d949c9fee9f674c3f7b79561669f097cdc9d1e5714608d9a192e17265d",
     "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50847451,
-      "title": "Pretraining Data Can Play a Large Role in Misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "score": 53,
-      "comments": 31
+      "id": 50857431,
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "score": 1455,
+      "comments": 793
     },
     {
-      "id": 50843712,
-      "title": "GitLab pushes a prompt injection to every instance",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "score": 466,
-      "comments": 270
+      "id": 50863065,
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "score": 108,
+      "comments": 33
     },
     {
-      "id": 50844197,
-      "title": "Bring back netbooks please",
-      "url": "https://jetgirl.art/bring-back-netbooks-please/",
-      "score": 234,
-      "comments": 266
+      "id": 50862859,
+      "title": "Notes on the TRACE Act",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "score": 126,
+      "comments": 40
     },
     {
-      "id": 50842081,
-      "title": "Evangelion UI",
-      "url": "https://www.ff.bio/ui/evangelion",
-      "score": 380,
-      "comments": 89
+      "id": 50860580,
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "score": 297,
+      "comments": 69
     },
     {
-      "id": 50843521,
-      "title": "Attention really is all you need",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "score": 402,
-      "comments": 153
+      "id": 50838363,
+      "title": "Show HN: I built a retro game console for my kids",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "score": 258,
+      "comments": 62
     }
   ]
 }
