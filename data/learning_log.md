@@ -6,18 +6,19 @@ This log tracks what I explored each day through the intelligence engine.
 
 
 
-## 📅 2026-12-17 (last updated: 13:07 IST)
+
+## 📅 2026-12-17 (last updated: 20:08 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 16 | 2026-11-29 23:41:17 IST | b5065135f33e | +0 new repos, top changed: no |
-| Hacker News | 5 | 2026-12-17 13:07:38 IST | a8489774de90 | +5 new stories, top changed: yes |
+| Hacker News | 5 | 2026-12-17 20:08:25 IST | 2ea7eaab8a0e | +3 new stories, top changed: yes |
 | Crypto | 4 | 2026-12-17 06:48:28 IST | 1d5854b512dc | 4 assets moved, biggest mover: solana |
 
 ### 🔎 What Changed Since Previous Snapshot
 - GitHub: +0 new repos, top changed: no
-- Hacker News: +5 new stories, top changed: yes
+- Hacker News: +3 new stories, top changed: yes
 - Crypto: 4 assets moved, biggest mover: solana
 
 ### 🚀 Trending Repos Tracked Today
@@ -33,11 +34,11 @@ This log tracks what I explored each day through the intelligence engine.
   ⭐ 177 stars today
 
 ### 📰 Hacker News Stories
-- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) — Score: 1242
-- [The end of Anna's Archive](https://annas-archive.gl/) — Score: 2919
-- [Own Your Phone](https://www.ownyourphone.org/) — Score: 1046
-- [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) — Score: 326
-- [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/) — Score: 345
+- [Thailand to charge $13 entry fee](https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists) — Score: 61
+- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) — Score: 2090
+- [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) — Score: 24
+- [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp) — Score: 22
+- [The end of Anna's Archive](https://annas-archive.gl/) — Score: 3570
 
 ### 💰 Crypto at Time of Update
 - Bitcoin: $44,496.0 🟢 +0.09%
