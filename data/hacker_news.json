@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-15 22:44:22 UTC",
-    "fetched_at_ist": "2026-12-16 04:14:22 IST",
+    "fetched_at_utc": "2026-12-17 07:37:38 UTC",
+    "fetched_at_ist": "2026-12-17 13:07:38 IST",
     "item_count": 5,
-    "content_hash": "4dfd9bc54aa95ed16dad26d8ae6e9e6ebe217422c0c4015e7e8ca7eb73af14c5",
-    "previous_hash": "a9b0f1e41069ebab82ef5f60f3a86e30164b700b18409349b14f38b54dbe46f2",
+    "content_hash": "a8489774de901fcf3aa763157f28a33c9b990b4c5d92200648ddbaece4540088",
+    "previous_hash": "4dfd9bc54aa95ed16dad26d8ae6e9e6ebe217422c0c4015e7e8ca7eb73af14c5",
     "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50906571,
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "score": 1511,
-      "comments": 732
+      "id": 50927980,
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "score": 1242,
+      "comments": 491
     },
     {
-      "id": 50910525,
-      "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "score": 151,
-      "comments": 44
+      "id": 50924202,
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "score": 2919,
+      "comments": 717
     },
     {
-      "id": 50909348,
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "score": 406,
-      "comments": 146
+      "id": 50925154,
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "score": 1046,
+      "comments": 282
     },
     {
-      "id": 50905886,
-      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-      "url": "https://news.ycombinator.com/item?id=50905886",
-      "score": 58,
-      "comments": 16
+      "id": 50928210,
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "score": 326,
+      "comments": 118
     },
     {
-      "id": 50906074,
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://news.ycombinator.com/item?id=50906074",
-      "score": 498,
-      "comments": 372
+      "id": 50926931,
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "score": 345,
+      "comments": 52
     }
   ]
 }

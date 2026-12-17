@@ -5,13 +5,14 @@ This log tracks what I explored each day through the intelligence engine.
 ---
 
 
-## 📅 2026-12-17 (last updated: 06:48 IST)
+
+## 📅 2026-12-17 (last updated: 13:07 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 16 | 2026-11-29 23:41:17 IST | b5065135f33e | +0 new repos, top changed: no |
-| Hacker News | 5 | 2026-12-16 04:14:22 IST | 4dfd9bc54aa9 | +5 new stories, top changed: yes |
+| Hacker News | 5 | 2026-12-17 13:07:38 IST | a8489774de90 | +5 new stories, top changed: yes |
 | Crypto | 4 | 2026-12-17 06:48:28 IST | 1d5854b512dc | 4 assets moved, biggest mover: solana |
 
 ### 🔎 What Changed Since Previous Snapshot
@@ -32,11 +33,11 @@ This log tracks what I explored each day through the intelligence engine.
   ⭐ 177 stars today
 
 ### 📰 Hacker News Stories
-- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) — Score: 1511
-- [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy) — Score: 151
-- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) — Score: 406
-- [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886) — Score: 58
-- [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074) — Score: 498
+- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) — Score: 1242
+- [The end of Anna's Archive](https://annas-archive.gl/) — Score: 2919
+- [Own Your Phone](https://www.ownyourphone.org/) — Score: 1046
+- [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) — Score: 326
+- [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/) — Score: 345
 
 ### 💰 Crypto at Time of Update
 - Bitcoin: $44,496.0 🟢 +0.09%
