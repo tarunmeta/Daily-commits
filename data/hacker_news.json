@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-19 18:44:17 UTC",
-    "fetched_at_ist": "2026-12-20 00:14:17 IST",
+    "fetched_at_utc": "2026-12-19 21:44:45 UTC",
+    "fetched_at_ist": "2026-12-20 03:14:45 IST",
     "item_count": 5,
-    "content_hash": "67f7d009d8925fc0af455765503f8dad1e7d4cae9ffd083ef355c1947dd9333b",
-    "previous_hash": "cb20ce4e6f2225fa64b5820d4bcae4b9fadbb53c12c82dde9c41b0880359ce78",
-    "new_story_ids_vs_previous": 4,
+    "content_hash": "2ac067f88f2d3cf196f2b0a348a32ce27c4b9a784cbe8c49d7d81e7ea23c8d14",
+    "previous_hash": "67f7d009d8925fc0af455765503f8dad1e7d4cae9ffd083ef355c1947dd9333b",
+    "new_story_ids_vs_previous": 3,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50966598,
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "url": "https://github.com/the-shop/mitnc",
-      "score": 700,
-      "comments": 214
+      "id": 50968353,
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "score": 672,
+      "comments": 245
     },
     {
       "id": 50967977,
-      "title": "Brilliant Computer Chip Diné Weaving",
+      "title": "Brilliant computer chip Diné weaving",
       "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "score": 25,
-      "comments": 2
+      "score": 99,
+      "comments": 15
     },
     {
-      "id": 50928555,
-      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
-      "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
-      "score": 229,
-      "comments": 124
+      "id": 50965110,
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "score": 48,
+      "comments": 7
     },
     {
-      "id": 50965083,
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "score": 1047,
-      "comments": 411
+      "id": 50955613,
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "score": 31,
+      "comments": 6
     },
     {
-      "id": 50964784,
-      "title": "The Wastefulness of Tech",
-      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-      "score": 344,
-      "comments": 220
+      "id": 50966598,
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 1412,
+      "comments": 369
     }
   ]
 }
