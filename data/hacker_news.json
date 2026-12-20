@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-19 21:44:45 UTC",
-    "fetched_at_ist": "2026-12-20 03:14:45 IST",
+    "fetched_at_utc": "2026-12-20 00:07:38 UTC",
+    "fetched_at_ist": "2026-12-20 05:37:38 IST",
     "item_count": 5,
-    "content_hash": "2ac067f88f2d3cf196f2b0a348a32ce27c4b9a784cbe8c49d7d81e7ea23c8d14",
-    "previous_hash": "67f7d009d8925fc0af455765503f8dad1e7d4cae9ffd083ef355c1947dd9333b",
-    "new_story_ids_vs_previous": 3,
+    "content_hash": "e66fcdb1a79b7fceb1b297379bcb5bca1322f4c3bbb240d086b542620d78edb4",
+    "previous_hash": "2ac067f88f2d3cf196f2b0a348a32ce27c4b9a784cbe8c49d7d81e7ea23c8d14",
+    "new_story_ids_vs_previous": 2,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50968353,
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "score": 672,
-      "comments": 245
+      "id": 50971112,
+      "title": "Don't Pay Claude API Rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "score": 223,
+      "comments": 95
     },
     {
-      "id": 50967977,
-      "title": "Brilliant computer chip Diné weaving",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "score": 99,
-      "comments": 15
+      "id": 50968353,
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "score": 959,
+      "comments": 334
     },
     {
       "id": 50965110,
       "title": "What code looks like when you're blind",
       "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "score": 48,
-      "comments": 7
+      "score": 156,
+      "comments": 23
     },
     {
       "id": 50955613,
       "title": "City Wikis could make the internet kinda fun again",
       "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "score": 31,
-      "comments": 6
+      "score": 129,
+      "comments": 38
     },
     {
-      "id": 50966598,
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
-      "score": 1412,
-      "comments": 369
+      "id": 50961166,
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "score": 147,
+      "comments": 75
     }
   ]
 }

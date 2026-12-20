@@ -5,44 +5,45 @@ This log tracks what I explored each day through the intelligence engine.
 ---
 
 
-## 📅 2026-12-20 (last updated: 03:14 IST)
+
+## 📅 2026-12-20 (last updated: 05:37 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
-| GitHub Trending | 16 | 2026-11-29 23:41:17 IST | b5065135f33e | +0 new repos, top changed: no |
-| Hacker News | 5 | 2026-12-20 03:14:45 IST | 2ac067f88f2d | +3 new stories, top changed: yes |
-| Crypto | 4 | 2026-12-19 13:57:21 IST | 014a3692c535 | 4 assets moved, biggest mover: ethereum |
+| GitHub Trending | 14 | 2026-12-20 05:37:37 IST | 2f3b467a6bff | +14 new repos, top changed: yes |
+| Hacker News | 5 | 2026-12-20 05:37:38 IST | e66fcdb1a79b | +2 new stories, top changed: yes |
+| Crypto | 4 | 2026-12-20 05:37:37 IST | 620d1016d944 | 4 assets moved, biggest mover: solana |
 
 ### 🔎 What Changed Since Previous Snapshot
-- GitHub: +0 new repos, top changed: no
-- Hacker News: +3 new stories, top changed: yes
-- Crypto: 4 assets moved, biggest mover: ethereum
+- GitHub: +14 new repos, top changed: yes
+- Hacker News: +2 new stories, top changed: yes
+- Crypto: 4 assets moved, biggest mover: solana
 
 ### 🚀 Trending Repos Tracked Today
-- **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** (Python) — A Claude Code skill bundle for bug hunting and external red-team work - 85 skill  
-  ⭐ 1,219 stars today
-- **[obra/superpowers](https://github.com/obra/superpowers)** (Shell) — An agentic skills framework & software development methodology that works.  
-  ⭐ 825 stars today
-- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** (Python) — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything  
-  ⭐ 617 stars today
-- **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** (Python) — 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.  
-  ⭐ 355 stars today
-- **[cursor/plugins](https://github.com/cursor/plugins)** (TypeScript) — Cursor plugin specification and official plugins  
-  ⭐ 177 stars today
+- **[google/GNM](https://github.com/google/GNM)** (Python) — An open ecosystem of parametric human models and perception stacks, starting wit  
+  ⭐ 351 stars today
+- **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** (TypeScript) — Cinematic launch films and motion design from code, directed by your coding agen  
+  ⭐ 1,319 stars today
+- **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** (Python) — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. A  
+  ⭐ 91 stars today
+- **[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** (JavaScript) — The open framework AI agents use to share knowledge with one another. Pack knowl  
+  ⭐ 21 stars today
+- **[mattpocock/skills](https://github.com/mattpocock/skills)** (Shell) — Skills for Real Engineers. Straight from my .agents directory.  
+  ⭐ 1,170 stars today
 
 ### 📰 Hacker News Stories
-- [Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353) — Score: 672
-- [Brilliant computer chip Diné weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) — Score: 99
-- [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) — Score: 48
-- [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again) — Score: 31
-- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) — Score: 1412
+- [Don't Pay Claude API Rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) — Score: 223
+- [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) — Score: 959
+- [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) — Score: 156
+- [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again) — Score: 129
+- [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter) — Score: 147
 
 ### 💰 Crypto at Time of Update
-- Bitcoin: $47,246.0 🟢 +5.78%
-- Ethereum: $1,577.9 🟢 +10.40%
-- Solana: $60.22 🟢 +8.69%
-- Bnb: $456.29 🟢 +5.68%
+- Bitcoin: $46,875.0 🟢 +2.33%
+- Ethereum: $1,558.26 🟢 +2.40%
+- Solana: $60.06 🟢 +3.65%
+- Bnb: $452.77 🟢 +2.07%
 
 ---
 ## 📅 2026-12-19 (last updated: 20:00 IST)

@@ -2,39 +2,39 @@
 
 > Evidence-first dashboard powered by GitHub Trending, Hacker News, and CoinGecko snapshots.
 
-**Last Meaningful Data Update (UTC):** `2026-12-19 21:44:45 UTC`
+**Last Meaningful Data Update (UTC):** `2026-12-20 00:07:38 UTC`
 **Commit Policy:** `Commit only when tracked content changes`
 
 ## 📌 Today at a Glance
 
-- Top GitHub repo: **elementalsouls/Claude-BugHunter**
-- BTC: **$47,246.0** ↑ (+5.78%)
-- HN top story: **Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code**
+- Top GitHub repo: **google/GNM**
+- BTC: **$46,875.0** ↑ (+2.33%)
+- HN top story: **Don't Pay Claude API Rates**
 
 ## 🔐 Data Freshness and Integrity
 
 | Source | Items | Last Fetch (UTC) | Hash | Change Summary |
 | :--- | ---: | :--- | :--- | :--- |
-| GitHub Trending | 16 | 2026-11-29 18:11:17 UTC | `b5065135f33e` | +0 new repos, top changed: no |
-| Hacker News | 5 | 2026-12-19 21:44:45 UTC | `2ac067f88f2d` | +3 new stories, top changed: yes |
-| Crypto | 4 | 2026-12-19 08:27:21 UTC | `014a3692c535` | 4 assets moved, biggest mover: ethereum |
+| GitHub Trending | 14 | 2026-12-20 00:07:37 UTC | `2f3b467a6bff` | +14 new repos, top changed: yes |
+| Hacker News | 5 | 2026-12-20 00:07:38 UTC | `e66fcdb1a79b` | +2 new stories, top changed: yes |
+| Crypto | 4 | 2026-12-20 00:07:37 UTC | `620d1016d944` | 4 assets moved, biggest mover: solana |
 
 ## 🧭 Change Summary
 
-- GitHub: +0 new repos, top changed: no
-- Hacker News: +3 new stories, top changed: yes
-- Crypto: 4 assets moved, biggest mover: ethereum
+- GitHub: +14 new repos, top changed: yes
+- Hacker News: +2 new stories, top changed: yes
+- Crypto: 4 assets moved, biggest mover: solana
 
 ## 🩺 Engine Health
 
 | Metric | Value |
 | :--- | :--- |
 | Date (IST) | `2026-12-20` |
-| Commits Today | `2` / `100` |
-| Remaining Today | `98` |
-| Progress | `░░░░░░░░░░░░░░░░░░░░` 2% |
+| Commits Today | `3` / `100` |
+| Remaining Today | `97` |
+| Progress | `░░░░░░░░░░░░░░░░░░░░` 3% |
 | Streak | `131` day(s) |
-| Last Commit (IST) | `2026-12-20 00:14:17 IST` |
+| Last Commit (IST) | `2026-12-20 03:14:45 IST` |
 | Count Source | `git-history` |
 | Status | 🔄 `on-track` |
 
@@ -48,39 +48,39 @@
 | 2026-12-17 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
 | 2026-12-18 | 5 | `█░░░░░░░░░░░░░░░░░░░` 5% |
 | 2026-12-19 | 5 | `█░░░░░░░░░░░░░░░░░░░` 5% |
-| 2026-12-20 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
+| 2026-12-20 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
 
 ## 💰 Crypto Snapshot
 
 | Asset | Price (USD) | 24h Change | Trend |
 | :--- | ---: | ---: | :---: |
-| Bitcoin | $47,246.0 | +5.78% | 🟢 |
-| Ethereum | $1,577.9 | +10.40% | 🟢 |
-| Solana | $60.22 | +8.69% | 🟢 |
-| Bnb | $456.29 | +5.68% | 🟢 |
+| Bitcoin | $46,875.0 | +2.33% | 🟢 |
+| Ethereum | $1,558.26 | +2.40% | 🟢 |
+| Solana | $60.06 | +3.65% | 🟢 |
+| Bnb | $452.77 | +2.07% | 🟢 |
 
 ## 🚀 Top Trending Repositories
 
 | Repository | Language | ⭐ Today | About |
 | :--- | :--- | ---: | :--- |
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 1,219 stars today | A Claude Code skill bundle for bug hunting and external red-team work - 85 skill… |
-| [obra/superpowers](https://github.com/obra/superpowers) | Shell | 825 stars today | An agentic skills framework & software development methodology that works. |
-| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | 617 stars today | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything… |
-| [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | 355 stars today | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
-| [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | 177 stars today | Cursor plugin specification and official plugins |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | 657 stars today | Knowledge infrastructure to make your agents smarter. Search, scrape and access … |
-| [nginx/nginx](https://github.com/nginx/nginx) | C | 96 stars today | The official NGINX Open Source repository. |
-| [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | C++ | 100 stars today | OpenVINO™ is an open source toolkit for optimizing and deploying AI inference |
+| [google/GNM](https://github.com/google/GNM) | Python | 351 stars today | An open ecosystem of parametric human models and perception stacks, starting wit… |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | 1,319 stars today | Cinematic launch films and motion design from code, directed by your coding agen… |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | 91 stars today | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. A… |
+| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | 21 stars today | The open framework AI agents use to share knowledge with one another. Pack knowl… |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 1,170 stars today | Skills for Real Engineers. Straight from my .agents directory. |
+| [commaai/openpilot](https://github.com/commaai/openpilot) | Python | 382 stars today | openpilot is an operating system for robotics. Currently, it upgrades the driver… |
+| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | 595 stars today | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite… |
+| [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | Python | 304 stars today | PhysicsNeMo is an open-source framework for researching, implementing, training,… |
 
 ## 📰 Top Hacker News Stories
 
 | Story | Score | 💬 |
 | :--- | ---: | ---: |
-| [Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353) | 672 | 245 |
-| [Brilliant computer chip Diné weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) | 99 | 15 |
-| [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) | 48 | 7 |
-| [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again) | 31 | 6 |
-| [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) | 1412 | 369 |
+| [Don't Pay Claude API Rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) | 223 | 95 |
+| [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) | 959 | 334 |
+| [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) | 156 | 23 |
+| [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again) | 129 | 38 |
+| [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter) | 147 | 75 |
 
 ---
 > This README is generated by automation scripts in `scripts/`.
