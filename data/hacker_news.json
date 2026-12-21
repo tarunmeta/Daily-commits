@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-20 00:07:38 UTC",
-    "fetched_at_ist": "2026-12-20 05:37:38 IST",
+    "fetched_at_utc": "2026-12-21 18:41:29 UTC",
+    "fetched_at_ist": "2026-12-22 00:11:29 IST",
     "item_count": 5,
-    "content_hash": "e66fcdb1a79b7fceb1b297379bcb5bca1322f4c3bbb240d086b542620d78edb4",
-    "previous_hash": "2ac067f88f2d3cf196f2b0a348a32ce27c4b9a784cbe8c49d7d81e7ea23c8d14",
-    "new_story_ids_vs_previous": 2,
+    "content_hash": "4b7a2f11b45d7da01da8a7c1c767903b0c6e78758ef2153336cff1d0157bdb80",
+    "previous_hash": "e66fcdb1a79b7fceb1b297379bcb5bca1322f4c3bbb240d086b542620d78edb4",
+    "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50971112,
-      "title": "Don't Pay Claude API Rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "score": 223,
-      "comments": 95
+      "id": 50993391,
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "score": 256,
+      "comments": 87
     },
     {
-      "id": 50968353,
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "score": 959,
-      "comments": 334
+      "id": 50992330,
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "score": 158,
+      "comments": 52
     },
     {
-      "id": 50965110,
-      "title": "What code looks like when you're blind",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "score": 156,
-      "comments": 23
+      "id": 50990663,
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "score": 248,
+      "comments": 69
     },
     {
-      "id": 50955613,
-      "title": "City Wikis could make the internet kinda fun again",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "score": 129,
-      "comments": 38
+      "id": 50991498,
+      "title": "The Anti-Singularity",
+      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+      "score": 155,
+      "comments": 70
     },
     {
-      "id": 50961166,
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "score": 147,
-      "comments": 75
+      "id": 50991037,
+      "title": "Darktable 5.8.0",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "score": 169,
+      "comments": 46
     }
   ]
 }

@@ -4,6 +4,46 @@ This log tracks what I explored each day through the intelligence engine.
 
 ---
 
+## 📅 2026-12-22 (last updated: 00:11 IST)
+
+### 🧪 Source Integrity Snapshot
+| Source | Items | Last Fetch (IST) | Hash | Change Signal |
+| :--- | ---: | :--- | :--- | :--- |
+| GitHub Trending | 14 | 2026-12-20 05:37:37 IST | 2f3b467a6bff | +14 new repos, top changed: yes |
+| Hacker News | 5 | 2026-12-22 00:11:29 IST | 4b7a2f11b45d | +5 new stories, top changed: yes |
+| Crypto | 4 | 2026-12-20 05:37:37 IST | 620d1016d944 | 4 assets moved, biggest mover: solana |
+
+### 🔎 What Changed Since Previous Snapshot
+- GitHub: +14 new repos, top changed: yes
+- Hacker News: +5 new stories, top changed: yes
+- Crypto: 4 assets moved, biggest mover: solana
+
+### 🚀 Trending Repos Tracked Today
+- **[google/GNM](https://github.com/google/GNM)** (Python) — An open ecosystem of parametric human models and perception stacks, starting wit  
+  ⭐ 351 stars today
+- **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** (TypeScript) — Cinematic launch films and motion design from code, directed by your coding agen  
+  ⭐ 1,319 stars today
+- **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** (Python) — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. A  
+  ⭐ 91 stars today
+- **[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** (JavaScript) — The open framework AI agents use to share knowledge with one another. Pack knowl  
+  ⭐ 21 stars today
+- **[mattpocock/skills](https://github.com/mattpocock/skills)** (Shell) — Skills for Real Engineers. Straight from my .agents directory.  
+  ⭐ 1,170 stars today
+
+### 📰 Hacker News Stories
+- [Pi Roam](https://pi.dev/roam) — Score: 256
+- [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) — Score: 158
+- [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/) — Score: 248
+- [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057) — Score: 155
+- [Darktable 5.8.0](https://www.darktable.org/2026/12/darktable-5.8.0-released/) — Score: 169
+
+### 💰 Crypto at Time of Update
+- Bitcoin: $46,875.0 🟢 +2.33%
+- Ethereum: $1,558.26 🟢 +2.40%
+- Solana: $60.06 🟢 +3.65%
+- Bnb: $452.77 🟢 +2.07%
+
+---
 
 
 
