@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-21 18:41:29 UTC",
-    "fetched_at_ist": "2026-12-22 00:11:29 IST",
+    "fetched_at_utc": "2026-12-22 07:33:40 UTC",
+    "fetched_at_ist": "2026-12-22 13:03:40 IST",
     "item_count": 5,
-    "content_hash": "4b7a2f11b45d7da01da8a7c1c767903b0c6e78758ef2153336cff1d0157bdb80",
-    "previous_hash": "e66fcdb1a79b7fceb1b297379bcb5bca1322f4c3bbb240d086b542620d78edb4",
+    "content_hash": "e4e18aab550deb26cdb32d8e36cd9ea497a13da817797131b1310f3b71d0686b",
+    "previous_hash": "4b7a2f11b45d7da01da8a7c1c767903b0c6e78758ef2153336cff1d0157bdb80",
     "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50993391,
-      "title": "Pi Roam",
-      "url": "https://pi.dev/roam",
-      "score": 256,
-      "comments": 87
+      "id": 51002442,
+      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "score": 224,
+      "comments": 61
     },
     {
-      "id": 50992330,
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "score": 158,
-      "comments": 52
+      "id": 50999227,
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "score": 1748,
+      "comments": 519
     },
     {
-      "id": 50990663,
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "score": 248,
-      "comments": 69
+      "id": 51000839,
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "score": 483,
+      "comments": 187
     },
     {
-      "id": 50991498,
-      "title": "The Anti-Singularity",
-      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-      "score": 155,
-      "comments": 70
+      "id": 51000756,
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "score": 480,
+      "comments": 97
     },
     {
-      "id": 50991037,
-      "title": "Darktable 5.8.0",
-      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-      "score": 169,
-      "comments": 46
+      "id": 50995718,
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "score": 1143,
+      "comments": 1259
     }
   ]
 }
