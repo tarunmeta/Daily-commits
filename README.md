@@ -2,13 +2,13 @@
 
 > Evidence-first dashboard powered by GitHub Trending, Hacker News, and CoinGecko snapshots.
 
-**Last Meaningful Data Update (UTC):** `2026-12-22 15:18:43 UTC`
+**Last Meaningful Data Update (UTC):** `2026-12-23 07:19:19 UTC`
 **Commit Policy:** `Commit only when tracked content changes`
 
 ## 📌 Today at a Glance
 
 - Top GitHub repo: **google/GNM**
-- BTC: **$45,483.0** ↑ (+0.57%)
+- BTC: **$47,341.0** ↑ (+5.65%)
 - HN top story: **Claude won't finish an XSS audit on my own website without "Defense Access"**
 
 ## 🔐 Data Freshness and Integrity
@@ -17,24 +17,24 @@
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 14 | 2026-12-20 00:07:37 UTC | `2f3b467a6bff` | +14 new repos, top changed: yes |
 | Hacker News | 5 | 2026-12-22 07:33:40 UTC | `e4e18aab550d` | +5 new stories, top changed: yes |
-| Crypto | 4 | 2026-12-22 15:18:43 UTC | `37b7709231ca` | 4 assets moved, biggest mover: bnb |
+| Crypto | 4 | 2026-12-23 07:19:19 UTC | `2f57491c8d20` | 4 assets moved, biggest mover: bitcoin |
 
 ## 🧭 Change Summary
 
 - GitHub: +14 new repos, top changed: yes
 - Hacker News: +5 new stories, top changed: yes
-- Crypto: 4 assets moved, biggest mover: bnb
+- Crypto: 4 assets moved, biggest mover: bitcoin
 
 ## 🩺 Engine Health
 
 | Metric | Value |
 | :--- | :--- |
 | Date (IST) | `2026-12-23` |
-| Commits Today | `2` / `100` |
-| Remaining Today | `98` |
-| Progress | `░░░░░░░░░░░░░░░░░░░░` 2% |
+| Commits Today | `3` / `100` |
+| Remaining Today | `97` |
+| Progress | `░░░░░░░░░░░░░░░░░░░░` 3% |
 | Streak | `133` day(s) |
-| Last Commit (IST) | `2026-12-23 02:28:40 IST` |
+| Last Commit (IST) | `2026-12-23 06:43:32 IST` |
 | Count Source | `git-history` |
 | Status | 🔄 `on-track` |
 
@@ -48,16 +48,16 @@
 | 2026-12-20 | 6 | `█░░░░░░░░░░░░░░░░░░░` 6% |
 | 2026-12-21 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
 | 2026-12-22 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
-| 2026-12-23 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
+| 2026-12-23 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
 
 ## 💰 Crypto Snapshot
 
 | Asset | Price (USD) | 24h Change | Trend |
 | :--- | ---: | ---: | :---: |
-| Bitcoin | $45,483.0 | +0.57% | 🟢 |
-| Ethereum | $1,471.09 | -0.65% | 🔴 |
-| Solana | $57.51 | -0.28% | 🔴 |
-| Bnb | $443.68 | +0.86% | 🟢 |
+| Bitcoin | $47,341.0 | +5.65% | 🟢 |
+| Ethereum | $1,523.74 | +4.99% | 🟢 |
+| Solana | $58.74 | +3.46% | 🟢 |
+| Bnb | $450.96 | +3.06% | 🟢 |
 
 ## 🚀 Top Trending Repositories
 
