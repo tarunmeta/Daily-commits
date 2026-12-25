@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-23 20:42:14 UTC",
-    "fetched_at_ist": "2026-12-24 02:12:14 IST",
+    "fetched_at_utc": "2026-12-25 00:36:48 UTC",
+    "fetched_at_ist": "2026-12-25 06:06:48 IST",
     "item_count": 5,
-    "content_hash": "db44c50c2bca99b8ac8cab112773f3166b00eb85848656046b72c3c001ea6dbb",
-    "previous_hash": "e4e18aab550deb26cdb32d8e36cd9ea497a13da817797131b1310f3b71d0686b",
+    "content_hash": "50ff34f1dc3071d8077096a0e89432f30a8b70b14c5aeb57ebb08d76aca7ec81",
+    "previous_hash": "db44c50c2bca99b8ac8cab112773f3166b00eb85848656046b72c3c001ea6dbb",
     "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 51025885,
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "score": 583,
-      "comments": 96
+      "id": 51027595,
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "score": 913,
+      "comments": 334
     },
     {
-      "id": 51026332,
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "score": 179,
-      "comments": 83
+      "id": 50991550,
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "score": 615,
+      "comments": 84
     },
     {
-      "id": 51025260,
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "score": 205,
-      "comments": 90
+      "id": 51041924,
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "score": 260,
+      "comments": 51
     },
     {
-      "id": 51028154,
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "score": 17,
-      "comments": 2
+      "id": 51043148,
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "score": 93,
+      "comments": 24
     },
     {
-      "id": 51022963,
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "score": 267,
-      "comments": 75
+      "id": 51039008,
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "score": 394,
+      "comments": 191
     }
   ]
 }

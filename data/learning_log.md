@@ -4,13 +4,14 @@ This log tracks what I explored each day through the intelligence engine.
 
 ---
 
-## 📅 2026-12-25 (last updated: 01:59 IST)
+
+## 📅 2026-12-25 (last updated: 06:06 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 14 | 2026-12-20 05:37:37 IST | 2f3b467a6bff | +14 new repos, top changed: yes |
-| Hacker News | 5 | 2026-12-24 02:12:14 IST | db44c50c2bca | +5 new stories, top changed: yes |
+| Hacker News | 5 | 2026-12-25 06:06:48 IST | 50ff34f1dc30 | +5 new stories, top changed: yes |
 | Crypto | 4 | 2026-12-25 01:59:06 IST | 460b309ec7da | 4 assets moved, biggest mover: bitcoin |
 
 ### 🔎 What Changed Since Previous Snapshot
@@ -31,11 +32,11 @@ This log tracks what I explored each day through the intelligence engine.
   ⭐ 1,170 stars today
 
 ### 📰 Hacker News Stories
-- [Shellvetica](https://eieio.games/shellvetica/) — Score: 583
-- [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) — Score: 179
-- [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) — Score: 205
-- [Reverse-engineering a tiny 1980s chip that plays Christmas tunes](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html) — Score: 17
-- [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) — Score: 267
+- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) — Score: 913
+- [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) — Score: 615
+- [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) — Score: 260
+- [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) — Score: 93
+- [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) — Score: 394
 
 ### 💰 Crypto at Time of Update
 - Bitcoin: $48,346.0 🟢 +2.60%
@@ -44,9 +45,6 @@ This log tracks what I explored each day through the intelligence engine.
 - Bnb: $457.32 🟢 +0.90%
 
 ---
-
-
-
 ## 📅 2026-12-24 (last updated: 02:12 IST)
 
 ### 🧪 Source Integrity Snapshot
