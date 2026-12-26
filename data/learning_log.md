@@ -5,19 +5,20 @@ This log tracks what I explored each day through the intelligence engine.
 ---
 
 
-## 📅 2026-12-26 (last updated: 05:55 IST)
+
+## 📅 2026-12-26 (last updated: 11:57 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 14 | 2026-12-20 05:37:37 IST | 2f3b467a6bff | +14 new repos, top changed: yes |
 | Hacker News | 5 | 2026-12-25 06:06:48 IST | 50ff34f1dc30 | +5 new stories, top changed: yes |
-| Crypto | 4 | 2026-12-26 05:55:30 IST | 92c9c3971ea8 | 4 assets moved, biggest mover: ethereum |
+| Crypto | 4 | 2026-12-26 11:57:56 IST | 31afd956455a | 4 assets moved, biggest mover: solana |
 
 ### 🔎 What Changed Since Previous Snapshot
 - GitHub: +14 new repos, top changed: yes
 - Hacker News: +5 new stories, top changed: yes
-- Crypto: 4 assets moved, biggest mover: ethereum
+- Crypto: 4 assets moved, biggest mover: solana
 
 ### 🚀 Trending Repos Tracked Today
 - **[google/GNM](https://github.com/google/GNM)** (Python) — An open ecosystem of parametric human models and perception stacks, starting wit  
@@ -39,10 +40,10 @@ This log tracks what I explored each day through the intelligence engine.
 - [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) — Score: 394
 
 ### 💰 Crypto at Time of Update
-- Bitcoin: $49,764.0 🟢 +1.13%
-- Ethereum: $1,583.78 🟢 +1.64%
-- Solana: $61.2 🔴 -0.02%
-- Bnb: $466.68 🟢 +0.79%
+- Bitcoin: $48,917.0 🔴 -1.63%
+- Ethereum: $1,558.2 🔴 -0.94%
+- Solana: $59.84 🔴 -2.99%
+- Bnb: $461.85 🔴 -1.27%
 
 ---
 ## 📅 2026-12-25 (last updated: 06:06 IST)
