@@ -2,13 +2,13 @@
 
 > Evidence-first dashboard powered by GitHub Trending, Hacker News, and CoinGecko snapshots.
 
-**Last Meaningful Data Update (UTC):** `2026-12-26 18:25:28 UTC`
+**Last Meaningful Data Update (UTC):** `2026-12-26 22:16:19 UTC`
 **Commit Policy:** `Commit only when tracked content changes`
 
 ## 📌 Today at a Glance
 
 - Top GitHub repo: **google/GNM**
-- BTC: **$49,602.0** ↑ (+0.26%)
+- BTC: **$49,232.0** ↓ (-1.71%)
 - HN top story: **Show HN: Touch screens for Home Assistant – esphome / lvgl**
 
 ## 🔐 Data Freshness and Integrity
@@ -17,7 +17,7 @@
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 14 | 2026-12-20 00:07:37 UTC | `2f3b467a6bff` | +14 new repos, top changed: yes |
 | Hacker News | 5 | 2026-12-26 13:37:55 UTC | `c3fa28955e8e` | +5 new stories, top changed: yes |
-| Crypto | 4 | 2026-12-26 18:25:28 UTC | `75ed38a6bfc3` | 4 assets moved, biggest mover: solana |
+| Crypto | 4 | 2026-12-26 22:16:19 UTC | `2bfc1ccb0380` | 4 assets moved, biggest mover: solana |
 
 ## 🧭 Change Summary
 
@@ -29,12 +29,12 @@
 
 | Metric | Value |
 | :--- | :--- |
-| Date (IST) | `2026-12-26` |
-| Commits Today | `5` / `100` |
-| Remaining Today | `95` |
-| Progress | `█░░░░░░░░░░░░░░░░░░░` 5% |
-| Streak | `135` day(s) |
-| Last Commit (IST) | `2026-12-26 19:07:56 IST` |
+| Date (IST) | `2026-12-27` |
+| Commits Today | `1` / `100` |
+| Remaining Today | `99` |
+| Progress | `░░░░░░░░░░░░░░░░░░░░` 1% |
+| Streak | `0` day(s) |
+| Last Commit (IST) | `2026-12-26 23:55:28 IST` |
 | Count Source | `git-history` |
 | Status | 🔄 `on-track` |
 
@@ -42,22 +42,22 @@
 
 | Date | Commits | Progress |
 | :--- | :--- | :--- |
-| 2026-12-20 | 6 | `█░░░░░░░░░░░░░░░░░░░` 6% |
 | 2026-12-21 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
 | 2026-12-22 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
 | 2026-12-23 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
 | 2026-12-24 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
 | 2026-12-25 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
 | 2026-12-26 | 5 | `█░░░░░░░░░░░░░░░░░░░` 5% |
+| 2026-12-27 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
 
 ## 💰 Crypto Snapshot
 
 | Asset | Price (USD) | 24h Change | Trend |
 | :--- | ---: | ---: | :---: |
-| Bitcoin | $49,602.0 | +0.26% | 🟢 |
-| Ethereum | $1,583.74 | +0.53% | 🟢 |
-| Solana | $60.25 | -1.40% | 🔴 |
-| Bnb | $467.28 | +0.29% | 🟢 |
+| Bitcoin | $49,232.0 | -1.71% | 🔴 |
+| Ethereum | $1,574.24 | -1.62% | 🔴 |
+| Solana | $59.95 | -2.80% | 🔴 |
+| Bnb | $465.39 | -0.75% | 🔴 |
 
 ## 🚀 Top Trending Repositories
 
