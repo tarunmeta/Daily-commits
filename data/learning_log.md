@@ -6,13 +6,14 @@ This log tracks what I explored each day through the intelligence engine.
 
 
 
-## 📅 2026-12-27 (last updated: 13:51 IST)
+
+## 📅 2026-12-27 (last updated: 21:02 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 14 | 2026-12-20 05:37:37 IST | 2f3b467a6bff | +14 new repos, top changed: yes |
-| Hacker News | 5 | 2026-12-26 19:07:55 IST | c3fa28955e8e | +5 new stories, top changed: yes |
+| Hacker News | 5 | 2026-12-27 21:02:17 IST | a9177ffd2d61 | +5 new stories, top changed: yes |
 | Crypto | 4 | 2026-12-27 13:51:23 IST | 7c25acd0b508 | 4 assets moved, biggest mover: ethereum |
 
 ### 🔎 What Changed Since Previous Snapshot
@@ -33,11 +34,11 @@ This log tracks what I explored each day through the intelligence engine.
   ⭐ 1,170 stars today
 
 ### 📰 Hacker News Stories
-- [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen) — Score: 99
-- [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/) — Score: 1253
-- [Simpler, Faster, Alternative to Nix](https://namios.dev/#) — Score: 17
-- [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147) — Score: 490
-- [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era) — Score: 605
+- [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595) — Score: 259
+- [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) — Score: 26
+- [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/) — Score: 43
+- [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) — Score: 31
+- [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) — Score: 212
 
 ### 💰 Crypto at Time of Update
 - Bitcoin: $49,656.0 🟢 +1.01%
