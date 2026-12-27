@@ -4,6 +4,7 @@ This log tracks what I explored each day through the intelligence engine.
 
 ---
 
+
 ## 📅 2026-12-27 (last updated: 03:46 IST)
 
 ### 🧪 Source Integrity Snapshot
@@ -44,10 +45,6 @@ This log tracks what I explored each day through the intelligence engine.
 - Bnb: $465.39 🔴 -0.75%
 
 ---
-
-
-
-
 ## 📅 2026-12-26 (last updated: 23:55 IST)
 
 ### 🧪 Source Integrity Snapshot
