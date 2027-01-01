@@ -2,98 +2,80 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://github.com/trending",
-    "fetched_at_utc": "2026-12-20 00:07:37 UTC",
-    "fetched_at_ist": "2026-12-20 05:37:37 IST",
-    "item_count": 14,
-    "content_hash": "2f3b467a6bff05e8aeff774471db075f872f226b1e35d210f48a0ca64f8d7b8e",
-    "previous_hash": "b5065135f33edeae3cf9d56994955b335e9f412ffcc54b5b1614c6e6c1e2a33d",
-    "new_repos_vs_previous": 14,
+    "fetched_at_utc": "2027-01-01 00:12:22 UTC",
+    "fetched_at_ist": "2027-01-01 05:42:22 IST",
+    "item_count": 11,
+    "content_hash": "4b318ad7d4bb8b9d39ee1d686c1b7f00284e72b54cedea12e7a6da07067a0b0e",
+    "previous_hash": "2f3b467a6bff05e8aeff774471db075f872f226b1e35d210f48a0ca64f8d7b8e",
+    "new_repos_vs_previous": 10,
     "top_repo_changed": true
   },
   "repos": [
     {
-      "name": "google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars_today": "351 stars today"
-    },
-    {
-      "name": "Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "language": "TypeScript",
-      "stars_today": "1,319 stars today"
-    },
-    {
-      "name": "sickn33/agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "stars_today": "91 stars today"
-    },
-    {
-      "name": "HiveForensics-AI/knolo-core",
-      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "language": "JavaScript",
-      "stars_today": "21 stars today"
+      "stars_today": "1,260 stars today"
     },
     {
       "name": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars_today": "1,170 stars today"
+      "stars_today": "1,489 stars today"
     },
     {
-      "name": "commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "language": "Python",
-      "stars_today": "382 stars today"
-    },
-    {
-      "name": "fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "stars_today": "595 stars today"
-    },
-    {
-      "name": "NVIDIA/physicsnemo",
-      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "language": "Python",
-      "stars_today": "304 stars today"
-    },
-    {
-      "name": "antirez/ds4",
-      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "language": "C",
-      "stars_today": "77 stars today"
-    },
-    {
-      "name": "0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "language": "Python",
-      "stars_today": "299 stars today"
-    },
-    {
-      "name": "seemoo-lab/openhaystack",
-      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-      "language": "Swift",
-      "stars_today": "128 stars today"
-    },
-    {
-      "name": "immich-app/immich",
-      "description": "High performance self-hosted photo and video management solution.",
+      "name": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
-      "stars_today": "165 stars today"
+      "stars_today": "207 stars today"
     },
     {
-      "name": "google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "name": "opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars_today": "464 stars today"
+      "stars_today": "968 stars today"
     },
     {
-      "name": "HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "name": "soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
-      "stars_today": "78 stars today"
+      "stars_today": "152 stars today"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars_today": "1,189 stars today"
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars_today": "318 stars today"
+    },
+    {
+      "name": "hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars_today": "35 stars today"
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "language": "Python",
+      "stars_today": "376 stars today"
+    },
+    {
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "stars_today": "1,774 stars today"
+    },
+    {
+      "name": "OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "stars_today": "213 stars today"
     }
   ]
 }

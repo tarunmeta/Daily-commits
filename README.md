@@ -2,26 +2,26 @@
 
 > Evidence-first dashboard powered by GitHub Trending, Hacker News, and CoinGecko snapshots.
 
-**Last Meaningful Data Update (UTC):** `2026-12-31 11:28:19 UTC`
+**Last Meaningful Data Update (UTC):** `2027-01-01 00:12:23 UTC`
 **Commit Policy:** `Commit only when tracked content changes`
 
 ## 📌 Today at a Glance
 
-- Top GitHub repo: **google/GNM**
-- BTC: **$50,998.0** ↑ (+4.35%)
-- HN top story: **New Collision Attacks on SHA-512 (37- and 38-step practical collisions)**
+- Top GitHub repo: **0x0funky/agent-sprite-forge**
+- BTC: **$49,369.0** ↓ (-1.24%)
+- HN top story: **River-1-Base: 2.66T-parameter open-weight model**
 
 ## 🔐 Data Freshness and Integrity
 
 | Source | Items | Last Fetch (UTC) | Hash | Change Summary |
 | :--- | ---: | :--- | :--- | :--- |
-| GitHub Trending | 14 | 2026-12-20 00:07:37 UTC | `2f3b467a6bff` | +14 new repos, top changed: yes |
-| Hacker News | 5 | 2026-12-27 15:32:17 UTC | `a9177ffd2d61` | +5 new stories, top changed: yes |
-| Crypto | 4 | 2026-12-31 11:28:19 UTC | `6f4cd60b3a34` | 4 assets moved, biggest mover: bitcoin |
+| GitHub Trending | 11 | 2027-01-01 00:12:22 UTC | `4b318ad7d4bb` | +10 new repos, top changed: yes |
+| Hacker News | 5 | 2027-01-01 00:12:23 UTC | `be5ee50751a1` | +5 new stories, top changed: yes |
+| Crypto | 4 | 2027-01-01 00:12:22 UTC | `7fa748e40d01` | 4 assets moved, biggest mover: bitcoin |
 
 ## 🧭 Change Summary
 
-- GitHub: +14 new repos, top changed: yes
+- GitHub: +10 new repos, top changed: yes
 - Hacker News: +5 new stories, top changed: yes
 - Crypto: 4 assets moved, biggest mover: bitcoin
 
@@ -30,11 +30,11 @@
 | Metric | Value |
 | :--- | :--- |
 | Date (IST) | `2027-01-01` |
-| Commits Today | `1` / `100` |
-| Remaining Today | `99` |
-| Progress | `░░░░░░░░░░░░░░░░░░░░` 1% |
-| Streak | `0` day(s) |
-| Last Commit (IST) | `2026-12-31 16:58:19 IST` |
+| Commits Today | `2` / `100` |
+| Remaining Today | `98` |
+| Progress | `░░░░░░░░░░░░░░░░░░░░` 2% |
+| Streak | `140` day(s) |
+| Last Commit (IST) | `2027-01-01 00:27:17 IST` |
 | Count Source | `git-history` |
 | Status | 🔄 `on-track` |
 
@@ -48,39 +48,39 @@
 | 2026-12-29 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
 | 2026-12-30 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
 | 2026-12-31 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
-| 2027-01-01 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
+| 2027-01-01 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 
 ## 💰 Crypto Snapshot
 
 | Asset | Price (USD) | 24h Change | Trend |
 | :--- | ---: | ---: | :---: |
-| Bitcoin | $50,998.0 | +4.35% | 🟢 |
-| Ethereum | $1,638.06 | +3.35% | 🟢 |
-| Solana | $60.92 | +0.78% | 🟢 |
-| Bnb | $473.85 | +2.59% | 🟢 |
+| Bitcoin | $49,369.0 | -1.24% | 🔴 |
+| Ethereum | $1,601.3 | +0.28% | 🟢 |
+| Solana | $59.91 | -0.69% | 🔴 |
+| Bnb | $463.43 | +0.02% | 🟢 |
 
 ## 🚀 Top Trending Repositories
 
 | Repository | Language | ⭐ Today | About |
 | :--- | :--- | ---: | :--- |
-| [google/GNM](https://github.com/google/GNM) | Python | 351 stars today | An open ecosystem of parametric human models and perception stacks, starting wit… |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | 1,319 stars today | Cinematic launch films and motion design from code, directed by your coding agen… |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | 91 stars today | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. A… |
-| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | 21 stars today | The open framework AI agents use to share knowledge with one another. Pack knowl… |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 1,170 stars today | Skills for Real Engineers. Straight from my .agents directory. |
-| [commaai/openpilot](https://github.com/commaai/openpilot) | Python | 382 stars today | openpilot is an operating system for robotics. Currently, it upgrades the driver… |
-| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | 595 stars today | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite… |
-| [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | Python | 304 stars today | PhysicsNeMo is an open-source framework for researching, implementing, training,… |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | 1,260 stars today | Agent skills that turn a request into 2D game art: characters, moves, maps, and … |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 1,489 stars today | Skills for Real Engineers. Straight from my .agents directory. |
+| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | TypeScript | 207 stars today | Shannon is an AI pentester for web applications and APIs. It analyzes your sourc… |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | 968 stars today | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/J… |
+| [soxoj/maigret](https://github.com/soxoj/maigret) | Python | 152 stars today | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | 1,189 stars today | Firecrawl is the knowledge infrastructure to make your agents smarter. It connec… |
+| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | TypeScript | 318 stars today | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D a… |
+| [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | Go | 35 stars today | 🪓 An orchestration engine for background tasks, AI agents, and durable workflows |
 
 ## 📰 Top Hacker News Stories
 
 | Story | Score | 💬 |
 | :--- | ---: | ---: |
-| [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595) | 259 | 80 |
-| [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) | 26 | 15 |
-| [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/) | 43 | 5 |
-| [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) | 31 | 9 |
-| [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) | 212 | 99 |
+| [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) | 481 | 114 |
+| [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions) | 84 | 48 |
+| [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) | 583 | 529 |
+| [Open Problems in History](https://historyproblems.com/about) | 50 | 17 |
+| [Grok 5](https://spacexsi.com/news/grok-5) | 580 | 411 |
 
 ---
 > This README is generated by automation scripts in `scripts/`.
