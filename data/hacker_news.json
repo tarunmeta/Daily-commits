@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2027-01-02 09:37:02 UTC",
-    "fetched_at_ist": "2027-01-02 15:07:02 IST",
+    "fetched_at_utc": "2027-01-02 16:37:02 UTC",
+    "fetched_at_ist": "2027-01-02 22:07:02 IST",
     "item_count": 5,
-    "content_hash": "c3aa17805a63c17be0312368fd15f1ac6df5294c084852e1563819d5721c274b",
-    "previous_hash": "c849c63ec89f44a04700e013ddc7cc6c43d0021949ced2977caadafb81f650ff",
+    "content_hash": "72fd54b6dc21df5fa7ad0bdebabb9ca138aeb3f2b474b343a1c3c2dda48244e5",
+    "previous_hash": "c3aa17805a63c17be0312368fd15f1ac6df5294c084852e1563819d5721c274b",
     "new_story_ids_vs_previous": 4,
     "top_story_changed": true
   },
   "stories": [
     {
+      "id": 51159838,
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+      "score": 197,
+      "comments": 50
+    },
+    {
+      "id": 51159201,
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "url": "https://42-decks.vercel.app/",
+      "score": 268,
+      "comments": 95
+    },
+    {
+      "id": 51160922,
+      "title": "Old Dell Optiplex running 27B model at 15 tps",
+      "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+      "score": 48,
+      "comments": 33
+    },
+    {
       "id": 51155532,
       "title": "Stewart Brand has died",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-      "score": 498,
-      "comments": 89
+      "score": 790,
+      "comments": 144
     },
     {
-      "id": 51156787,
-      "title": "Blood language: More sweat and tears than proper benchmarking",
-      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
-      "score": 152,
-      "comments": 64
-    },
-    {
-      "id": 51156201,
-      "title": "StarCraft Ghost Full Game Restored (Mostly)",
-      "url": "https://ghost.hack.build",
-      "score": 168,
-      "comments": 55
-    },
-    {
-      "id": 51147014,
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "url": "https://news.ycombinator.com/item?id=51147014",
-      "score": 533,
-      "comments": 474
-    },
-    {
-      "id": 51122560,
-      "title": "3D printing: How we print our own server parts",
-      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
-      "score": 118,
-      "comments": 42
+      "id": 51161166,
+      "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+      "url": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
+      "score": 90,
+      "comments": 18
     }
   ]
 }

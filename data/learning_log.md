@@ -6,13 +6,14 @@ This log tracks what I explored each day through the intelligence engine.
 
 
 
-## 📅 2027-01-02 (last updated: 15:07 IST)
+
+## 📅 2027-01-02 (last updated: 22:07 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 11 | 2027-01-01 05:42:22 IST | 4b318ad7d4bb | +10 new repos, top changed: yes |
-| Hacker News | 5 | 2027-01-02 15:07:02 IST | c3aa17805a63 | +4 new stories, top changed: yes |
+| Hacker News | 5 | 2027-01-02 22:07:02 IST | 72fd54b6dc21 | +4 new stories, top changed: yes |
 | Crypto | 4 | 2027-01-01 05:42:22 IST | 7fa748e40d01 | 4 assets moved, biggest mover: bitcoin |
 
 ### 🔎 What Changed Since Previous Snapshot
@@ -33,11 +34,11 @@ This log tracks what I explored each day through the intelligence engine.
   ⭐ 152 stars today
 
 ### 📰 Hacker News Stories
-- [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html) — Score: 498
-- [Blood language: More sweat and tears than proper benchmarking](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1) — Score: 152
-- [StarCraft Ghost Full Game Restored (Mostly)](https://ghost.hack.build) — Score: 168
-- [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014) — Score: 533
-- [3D printing: How we print our own server parts](https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/) — Score: 118
+- [CoMaps release 2026.12.27 – Indoor maps](https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/) — Score: 197
+- [3D cutaway of the USS Enterprise (NCC-1701-D)](https://42-decks.vercel.app/) — Score: 268
+- [Old Dell Optiplex running 27B model at 15 tps](https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/) — Score: 48
+- [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html) — Score: 790
+- [France Wants More ID Checks. Its ID Agency Just Got Hacked. Again](https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks) — Score: 90
 
 ### 💰 Crypto at Time of Update
 - Bitcoin: $49,369.0 🔴 -1.24%
