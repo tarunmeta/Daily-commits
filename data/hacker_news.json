@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2027-01-01 00:12:23 UTC",
-    "fetched_at_ist": "2027-01-01 05:42:23 IST",
+    "fetched_at_utc": "2027-01-02 02:35:44 UTC",
+    "fetched_at_ist": "2027-01-02 08:05:44 IST",
     "item_count": 5,
-    "content_hash": "be5ee50751a15b6d59ed329ef9f84bc6687a32297b8674f78e8c2c187e5ab1b5",
-    "previous_hash": "a9177ffd2d61c86c7add96f21df26e9c89850f8ba5e91f9e0785ba3bee05a986",
+    "content_hash": "c849c63ec89f44a04700e013ddc7cc6c43d0021949ced2977caadafb81f650ff",
+    "previous_hash": "be5ee50751a15b6d59ed329ef9f84bc6687a32297b8674f78e8c2c187e5ab1b5",
     "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 51136885,
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "score": 481,
-      "comments": 114
+      "id": 51147014,
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "score": 299,
+      "comments": 265
     },
     {
-      "id": 51139415,
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "score": 84,
-      "comments": 48
+      "id": 51148915,
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "score": 701,
+      "comments": 235
     },
     {
-      "id": 51134890,
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 583,
-      "comments": 529
+      "id": 51154626,
+      "title": "OpenAudible has been discontinued",
+      "url": "https://openaudible.org/",
+      "score": 33,
+      "comments": 15
     },
     {
-      "id": 51139625,
-      "title": "Open Problems in History",
-      "url": "https://historyproblems.com/about",
-      "score": 50,
-      "comments": 17
+      "id": 51146566,
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "score": 173,
+      "comments": 99
     },
     {
-      "id": 51138528,
-      "title": "Grok 5",
-      "url": "https://spacexsi.com/news/grok-5",
-      "score": 580,
-      "comments": 411
+      "id": 51092557,
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "score": 127,
+      "comments": 32
     }
   ]
 }
