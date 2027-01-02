@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2027-01-02 02:35:44 UTC",
-    "fetched_at_ist": "2027-01-02 08:05:44 IST",
+    "fetched_at_utc": "2027-01-02 09:37:02 UTC",
+    "fetched_at_ist": "2027-01-02 15:07:02 IST",
     "item_count": 5,
-    "content_hash": "c849c63ec89f44a04700e013ddc7cc6c43d0021949ced2977caadafb81f650ff",
-    "previous_hash": "be5ee50751a15b6d59ed329ef9f84bc6687a32297b8674f78e8c2c187e5ab1b5",
-    "new_story_ids_vs_previous": 5,
+    "content_hash": "c3aa17805a63c17be0312368fd15f1ac6df5294c084852e1563819d5721c274b",
+    "previous_hash": "c849c63ec89f44a04700e013ddc7cc6c43d0021949ced2977caadafb81f650ff",
+    "new_story_ids_vs_previous": 4,
     "top_story_changed": true
   },
   "stories": [
     {
+      "id": 51155532,
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "score": 498,
+      "comments": 89
+    },
+    {
+      "id": 51156787,
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "score": 152,
+      "comments": 64
+    },
+    {
+      "id": 51156201,
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "score": 168,
+      "comments": 55
+    },
+    {
       "id": 51147014,
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "url": "https://news.ycombinator.com/item?id=51147014",
-      "score": 299,
-      "comments": 265
+      "score": 533,
+      "comments": 474
     },
     {
-      "id": 51148915,
-      "title": "TRELLIS.3",
-      "url": "https://microsoft.github.io/TRELLIS.3/",
-      "score": 701,
-      "comments": 235
-    },
-    {
-      "id": 51154626,
-      "title": "OpenAudible has been discontinued",
-      "url": "https://openaudible.org/",
-      "score": 33,
-      "comments": 15
-    },
-    {
-      "id": 51146566,
-      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-      "url": "https://ooopsie.dev/",
-      "score": 173,
-      "comments": 99
-    },
-    {
-      "id": 51092557,
-      "title": "Vim flaw allows Linux, macOS command execution when opening files",
-      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-      "score": 127,
-      "comments": 32
+      "id": 51122560,
+      "title": "3D printing: How we print our own server parts",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "score": 118,
+      "comments": 42
     }
   ]
 }

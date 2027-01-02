@@ -5,18 +5,19 @@ This log tracks what I explored each day through the intelligence engine.
 ---
 
 
-## 📅 2027-01-02 (last updated: 08:05 IST)
+
+## 📅 2027-01-02 (last updated: 15:07 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 11 | 2027-01-01 05:42:22 IST | 4b318ad7d4bb | +10 new repos, top changed: yes |
-| Hacker News | 5 | 2027-01-02 08:05:44 IST | c849c63ec89f | +5 new stories, top changed: yes |
+| Hacker News | 5 | 2027-01-02 15:07:02 IST | c3aa17805a63 | +4 new stories, top changed: yes |
 | Crypto | 4 | 2027-01-01 05:42:22 IST | 7fa748e40d01 | 4 assets moved, biggest mover: bitcoin |
 
 ### 🔎 What Changed Since Previous Snapshot
 - GitHub: +10 new repos, top changed: yes
-- Hacker News: +5 new stories, top changed: yes
+- Hacker News: +4 new stories, top changed: yes
 - Crypto: 4 assets moved, biggest mover: bitcoin
 
 ### 🚀 Trending Repos Tracked Today
@@ -32,11 +33,11 @@ This log tracks what I explored each day through the intelligence engine.
   ⭐ 152 stars today
 
 ### 📰 Hacker News Stories
-- [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014) — Score: 299
-- [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/) — Score: 701
-- [OpenAudible has been discontinued](https://openaudible.org/) — Score: 33
-- [Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer](https://ooopsie.dev/) — Score: 173
-- [Vim flaw allows Linux, macOS command execution when opening files](https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh) — Score: 127
+- [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html) — Score: 498
+- [Blood language: More sweat and tears than proper benchmarking](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1) — Score: 152
+- [StarCraft Ghost Full Game Restored (Mostly)](https://ghost.hack.build) — Score: 168
+- [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014) — Score: 533
+- [3D printing: How we print our own server parts](https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/) — Score: 118
 
 ### 💰 Crypto at Time of Update
 - Bitcoin: $49,369.0 🔴 -1.24%
